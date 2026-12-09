@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-10</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; }
+  a.src:active { color: #0d6efd; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  .note a { color: #1d7fd6; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 10 日（星期四）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 9 日 03:00 – 12 月 10 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ClaudeDevs（Claude Developers）</span><span class="tag hot">🔥 今日热点</span><span class="time">X 显示时间：2026年12月9日 03:04（北京时间）</span></div>
+  <div class="summary">Anthropic 发布 agent harness 反模式指南：很多为弱模型写的脚手架现在只剩成本、不加效果；同时给了两个自查命令 prompt-audit 与 harness-audit。按帖子链接的 playbook：重复核验仪式、每步都加评审模型、强制分派子 agent、“IMPORTANT / MUST”之类的加粗词、按旧模型 sizing 的 token 预算，都是典型反模式——在内部 44 张工单的玩具基准上，单条反模式让每单成本上升 11%–89%，准确率却无提升；而 Claude Code 删掉 80% 以上的系统提示词后，编码评测无可测下降。</div>
+  <div class="insight"><b>为什么热：</b>窗口内 agent 帖热度第一——13,807 点赞、2,829,238 浏览、378 条回复。Anthropic 官方把“harness 瘦身”写成可执行清单，builder 圈都在对号入座。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>前端 agent 的系统提示词与工具编排同样会“过期变重”：模型升级后，旧的防呆提示、逐环节校验、强制子任务拆分都该定期审计。把“完成标准 + 一次终验”代替“每步复核”写进 harness，相当于给 agent 界面做性能预算——少一层中间态，就少一次等待和一个出错面。</div>
+  <div class="stats"><span>💬 回复 <b>378</b></span><span>🔁 转推 <b>922</b></span><span>❤️ 点赞 <b>13,807</b></span><span>👁️ 浏览 <b>2,829,238</b></span></div>
+  <a class="src" href="https://x.com/ClaudeDevs/status/2130377920824877172" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@NousResearch（Nous Research）</span><span class="tag hot">🔥 今日热点</span><span class="time">X 显示时间：2026年12月9日 04:13（北京时间）</span></div>
+  <div class="summary">Hermes Agent 1.0.0 正式出 beta：史上最大的一次可用性改版。重新设计的 Hermes Desktop 与 Webapp 在本机、远程服务器和 Hermes Cloud 之间作为一个整体生态无缝协作。</div>
+  <div class="insight"><b>为什么热：</b>12,301 点赞、1,620,537 浏览，窗口内第二热。开源 agent 阵营少见的“桌面 + 网页 + 云”三端一体发布。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>多端 agent 的关键不是三套界面，而是同一套会话与任务状态在三端连续：本地、远程、云端共享同一份上下文。做 agent 产品时，先定状态同步协议，再画界面；“在哪里打开都能接着干”是比单端体验更难的卖点。</div>
+  <div class="stats"><span>💬 回复 <b>605</b></span><span>🔁 转推 <b>1,142</b></span><span>❤️ 点赞 <b>12,301</b></span><span>👁️ 浏览 <b>1,620,537</b></span></div>
+  <a class="src" href="https://x.com/NousResearch/status/2130395444509323555" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@poteto（Lauren Tan）</span><span class="tag hot">🔥 今日热点</span><span class="time">X 显示时间：2026年12月9日 15:20（北京时间）</span></div>
+  <div class="summary">“有时候你就得这么跟它说：‘我们得快得多得多得多得多得多得多。惊艳我。我相信你，老兄。’”——一句“打气式”提示词，据说能让 coding agent 提速、更敢放手干。</div>
+  <div class="insight"><b>为什么热：</b>9,563 点赞、485 条回复。一句话戳中了所有人调 agent 的日常：带情绪的鼓励式指令居然成了可复制的 prompting 技巧，评论区在争论它到底有没有用。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>提示词正在变成产品界面的一部分：如果一句“快点、惊艳我”能改变 agent 的行为，那产品就该把“语气 / 急迫度”做成显式控件（强度滑杆、风格预设），而不是让用户在聊天框里手写情绪。把隐性的 prompting 技巧产品化，是 agent UX 最容易抄的作业。</div>
+  <div class="stats"><span>💬 回复 <b>485</b></span><span>🔁 转推 <b>369</b></span><span>❤️ 点赞 <b>9,563</b></span><span>👁️ 浏览 <b>314,337</b></span></div>
+  <a class="src" href="https://x.com/poteto/status/2130563337302004007" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@OpenAI（OpenAI）</span><span class="tag hot">🔥 今日热点</span><span class="time">X 显示时间：2026年12月9日 06:31（北京时间）</span></div>
+  <div class="summary">微软刚修复了一个 Windows .NET Framework 严重漏洞，是 Searchlight（@SLCyberSec）用 Codex 与 Daybreak 模型发现的，OpenAI 协调了披露响应。帖子还提到，最难的部分之一是确定这个漏洞的影响范围。</div>
+  <div class="insight"><b>为什么热：</b>2,820 点赞、462,664 浏览。agent 第一次以“漏洞发现者”身份出现在微软安全补丁的致谢链里——从写代码到审代码，agent 正在进入安全工作流。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>agent 审代码的界面不能只给“发现了 N 个问题”的列表：要给每个发现配影响范围、可复现路径和修复 diff。安全类 agent 产品的信任来自“证据链”界面——发现、定位、验证、修复四步都看得见，才敢让它碰生产代码。</div>
+  <div class="stats"><span>💬 回复 <b>414</b></span><span>🔁 转推 <b>276</b></span><span>❤️ 点赞 <b>2,820</b></span><span>👁️ 浏览 <b>462,664</b></span></div>
+  <a class="src" href="https://x.com/OpenAI/status/2130429982266843333" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ThomasOrTK（Thomas Kurian，Google Cloud CEO）</span><span class="tag hot">🔥 今日热点</span><span class="time">X 显示时间：2026年12月10日 00:20（北京时间）</span></div>
+  <div class="summary">自 10 月开放早期访问以来，Gemini agent 需求很大；今天起向全球各规模公司扩展：一个通用工作 agent——答问题、做知识工作、生成图片与媒体、写代码并运行。Sundar Pichai 当天也转引了这条消息。</div>
+  <div class="insight"><b>为什么热：</b>566 点赞、126,242 浏览。Google 把“通用工作 agent”作为正式产品线全球铺开，企业级 agent 之争进入拼落地阶段。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>“通用 agent”的前端难题是入口收敛：问答、文档、作图、跑代码四种工作流要共用一个会话、一种审批模型。做企业 agent 界面时，先想清楚“多技能共用一套 human-in-the-loop”怎么做——每种技能的确认、撤销、审计都不能各搞一套。</div>
+  <div class="stats"><span>💬 回复 <b>51</b></span><span>🔁 转推 <b>43</b></span><span>❤️ 点赞 <b>566</b></span><span>👁️ 浏览 <b>126,242</b></span></div>
+  <a class="src" href="https://x.com/ThomasOrTK/status/2130699146684412313" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@eshamanideep（Esha）</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 显示时间：2026年12月10日 00:05（北京时间）</span></div>
+  <div class="summary">推出 Envoy：给所有零售商用的购物 agent。亚马逊称用 AI 助手购物的用户购买可能性高 60%；Envoy 把这种能力带到你自己的应用和网站里，现开放早期体验。</div>
+  <div class="insight"><b>关键洞察：</b>2,435 点赞、818,042 浏览。agent 正在从“平台功能”变成“可嵌入组件”：购物 agent 不再是亚马逊专属，而是一段可以接进任何商城的服务；60% 的转化提升是它敢收费的底气。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>可嵌入 agent 的界面范式值得抄：浮层对话 + 商品卡片 + 一键加购——agent 的推荐必须落在可操作的商品组件上，而不是一段文字。做站内 agent 时，先把“推荐 → 加购 → 结算”的链路做成原生组件，再接对话层。</div>
+  <div class="stats"><span>💬 回复 <b>58</b></span><span>🔁 转推 <b>362</b></span><span>❤️ 点赞 <b>2,435</b></span><span>👁️ 浏览 <b>818,042</b></span></div>
+  <a class="src" href="https://x.com/eshamanideep/status/2130695265019420898" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo（Theo，t3.gg）</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 显示时间：2026年12月9日 14:49（北京时间）</span></div>
+  <div class="summary">T3 Code 的 thread groups（nightly 的 labs 功能）：一个主线程可以打开多个子线程，每个用不同的 harness、跑在不同的电脑上，最后在一个地方保持连贯。Theo 说“还有很多要打磨，但这感觉很超现实”。帖子转引了他自己前一天的演示。</div>
+  <div class="insight"><b>关键洞察：</b>2,102 点赞。agent IDE 正在从“一个会话”走向“会话树 + 多机编排”：不同 harness、不同机器的并行工作，需要一个能收敛的视图。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>多线程 agent 的界面核心是“分叉与合并”：线程树、每个分支的状态（运行中 / 等确认 / 已完成）、跨机器的进度同步。抄 T3 的做法：给每个子线程一张卡片，主线程只显示汇总与待决策项——用户一次只看一个决策点，而不是 N 个滚动的日志流。</div>
+  <div class="stats"><span>💬 回复 <b>168</b></span><span>🔁 转推 <b>28</b></span><span>❤️ 点赞 <b>2,102</b></span><span>👁️ 浏览 <b>162,788</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2130555508671361505" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ClaudeDevs（Claude Developers）</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 显示时间：2026年12月10日 01:58（北京时间）</span></div>
+  <div class="summary">自托管 Claude Managed Agents 的 agent 治理扩展：增加风险检测。已有能力是凭证放 vault、随时暂停 agent；现在 Claude 每天复查会话、标记高风险行为，比如 agent 滥用凭证或向外发送数据。</div>
+  <div class="insight"><b>关键洞察：</b>1,145 点赞。治理正在从“静态配置”变成“agent 审 agent”：每天一次的会话复查 + 风险标记，是把安全审计本身也 agent 化了。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>治理功能的前端形态是“审计时间线”：每天的复查结论、被标记的会话、风险等级、处置动作（暂停 / 撤销凭证）要排成一条可追溯的时间线。做长跑 agent 产品时，安全面板和任务面板同等重要——用户需要一眼看到“昨天 agent 有没有干坏事”。</div>
+  <div class="stats"><span>💬 回复 <b>89</b></span><span>🔁 转推 <b>77</b></span><span>❤️ 点赞 <b>1,145</b></span><span>👁️ 浏览 <b>81,405</b></span></div>
+  <a class="src" href="https://x.com/ClaudeDevs/status/2130723893526552608" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@SakanaAILabs（Sakana AI）</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 显示时间：2026年12月9日 13:10（北京时间）</span></div>
+  <div class="summary">推出 AutoSim：用数据写模拟器的 agent。AutoSim 在模拟程序空间里搜索，返回可执行代码，方程、参数与假设都明明白白摆出来；长时程 rollouts 上表现最好。</div>
+  <div class="insight"><b>关键洞察：</b>820 点赞、128 次转推。agent 的产出从“一段文字”升级到“可执行的世界模型”——而且要求假设透明、可检查，这是科学 agent 与聊天 agent 的分水岭。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>“假设透明”是科学类 agent 界面的硬需求：方程、参数、假设要和结果并排展示，支持逐项展开与修改。做数据 / 仿真类 agent 前端时，把“可执行代码 + 可检查假设”做成默认视图，而不是藏在日志里。</div>
+  <div class="stats"><span>💬 回复 <b>30</b></span><span>🔁 转推 <b>128</b></span><span>❤️ 点赞 <b>820</b></span><span>👁️ 浏览 <b>69,467</b></span></div>
+  <a class="src" href="https://x.com/SakanaAILabs/status/2130530540944289939" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@maksym_andr（Maksym Andriushchenko）</span><span class="tag frontier">🧭 前沿方案 · RSI 常驻主题</span><span class="time">X 显示时间：2026年12月9日 06:38（北京时间）</span></div>
+  <div class="summary">PostTrainBench 自 9 月以来毫无进展。他认为反映了两点：最强的 RSI 模型都被留在内部（例如 Fable 5.2 在 AI 研发任务上被著名地削弱过）；基准上好摘的果子已被摘完，进一步进展会更难。</div>
+  <div class="insight"><b>关键洞察：</b>热度很低（110 点赞、10,074 浏览），但它是本窗内唯一直接相关的 RSI 信号：公开基准停滞 ≠ 领域停滞——最强的自我改进模型可能根本不在公开基准上跑；“内部模型 vs 公开基准”的差距本身就是信号。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>评估类产品的界面要诚实标注“测的是什么、没测什么”：基准分旁边应注明模型版本、是否内部版、任务覆盖范围。做 eval 看板时，把“未覆盖的能力”也画出来——看不见的空白比数字本身更容易误导决策。</div>
+  <div class="stats"><span>💬 回复 <b>5</b></span><span>🔁 转推 <b>6</b></span><span>❤️ 点赞 <b>110</b></span><span>👁️ 浏览 <b>10,074</b></span></div>
+  <a class="src" href="https://x.com/maksym_andr/status/2130431972912570393" rel="noopener">查看原帖 ↗</a>
+</div>
+
+<div class="note">
+<b>📌 说明：</b>本期 10 条全部为 X 原创帖，均经 xtweet.py 逐条验证作者与帖文一致；引用帖/转帖已排除——其中 @poteto 转引的 xQc 用 Claude Code 做 Roblox 游戏片段内容属 @drahirt、@sundarpichai 转引的 Gemini agent 消息内容属 @ThomasOrTK（已改用原帖），@omarsar0 转引的 Envoy 内容属 @eshamanideep（已改用原帖）。窗口内共扫描 127 个账号主页、219 条候选帖，均经 xtweet.py 逐条验证；15 个账号主页本次拉取失败（cursor_ai、FactoryAI、firecrawl_dev、GuillaumeAlinSF、langchainai、MastraHQ、MetaAI、modal_labs、modelcontextprotocol、OpenRouterAI、raycastapp、sophie___yang、tldrdan、windsurf_ai、xai）。RSI（递归自我改进）常驻主题：本窗内唯一直接相关的帖是第 10 条 PostTrainBench 停滞观察；另 @ValsAI 提到其 RSI 与进攻性网络安全 eval 的沙箱安全投入（37 点赞），未入选。另有值得一看但未入选：@claudeai 的 Explore 页面（artifact 分享与再创作，960 点赞）；@perplexity_ai 的 Teammates 多人协作（多个 agent 在同一对话内共享上下文、交接任务）；@hwchase17 的 LangSmith Managed Agents（持久化 agent 托管：排程、记忆、沙箱、按用户授权）；@MiniMax_AI 称 MiniMax Code 比 Claude Code 少用 57% token 且基准只差 0.6 分；@_philschmid “删掉 90% 的 agent harness”的演讲（模型越强、脚手架越该瘦，与第 1 条呼应）。窗口内声量最大的非 agent 话题是 Nano Banana 3（多账号刷屏）与 Cloudflare 相关争议，已排除。
+</div>
+
+<footer>
+  每日 Agent 简报 · 2026-12-10 · 来源：X / Twitter 原创帖<br>
+  本简报仅汇总公开讨论，不构成投资或购买建议。
+</footer>
+
+</div>
+</body>
+</html>
