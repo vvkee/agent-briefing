@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-14</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 14 日（星期一）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 13 日 03:00 – 12 月 14 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@sama</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月13日 05:56（北京时间）</span></div>
+  <div class="summary">Sam Altman 一句话定位 6.3 Astra：能造复杂软件系统、发现新数学、自动化大量无聊工作、控制机器人——「甚至能给你点一份龙虾沙拉」。发布后第二天，官方叙事从跑分转向「全能执行者 + 生活琐事代办」。</div>
+  <div class="insight"><b>为什么热：</b>本窗口互动量断层第一（回复 1,799），「龙虾沙拉」成了能力边界的梗式标尺，评论区在争论代办类任务的可靠度。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>代办类 agent 的 UI 核心不是聊天框，而是下单前的确认卡：商品、价格、地址、取消窗口一屏说清，执行后给可撤销状态与订单回执——信任靠确认流，不靠模型自信。</div>
+  <div class="stats"><span>💬 回复 <b>1,799</b></span><span>🔁 转帖 <b>1,052</b></span><span>❤️ 点赞 <b>24,400</b></span><span>👀 浏览 <b>1,313,439</b></span></div>
+  <a class="src" href="https://x.com/sama/status/2131870791688175710">https://x.com/sama/status/2131870791688175710 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@krishnerkar</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月13日 06:23（北京时间）</span></div>
+  <div class="summary">一条 prompt 让 GPT 6.3 Astra 复刻圣家堂 144 年建造史的电影感延时：它用约 20 小时自己找历史档案、图片、蓝图与卫星影像，建出完整模型。长时程自主检索 + 3D 构建的标志性 demo。</div>
+  <div class="insight"><b>为什么热：</b>「一句话、20 小时、完整作品」把 persistent 长任务从概念变成可观看的成品，是今日传播最广的民间实测之一。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>20 小时任务必须有可断点续看的进度界面：阶段清单、已收集素材墙、中间产物预览、暂停/改向入口；没有中间态可见性，用户只会觉得它死了。</div>
+  <div class="stats"><span>💬 回复 <b>200</b></span><span>🔁 转帖 <b>499</b></span><span>❤️ 点赞 <b>4,985</b></span><span>👀 浏览 <b>639,746</b></span></div>
+  <a class="src" href="https://x.com/krishnerkar/status/2131877531280347304">https://x.com/krishnerkar/status/2131877531280347304 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@bot</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月13日 03:25（北京时间）</span></div>
+  <div class="summary">Grok Bot 现在能看到餐厅的实时可用情况：带照片、评价、营业时间找店，并一键订位。消费级 agent 从「推荐」跨到「查实时库存并完成预订」。</div>
+  <div class="insight"><b>为什么热：</b>实时可用性 + 一键完成是 agent 产品与搜索产品拉开差距的那一步，订位是高频刚需场景。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>实时库存类卡片要把「数据新鲜度」做成一等公民：更新时间、余位状态、订位失败的兜底选项；一键按钮背后必须有明确的确认与取消路径。</div>
+  <div class="stats"><span>💬 回复 <b>229</b></span><span>🔁 转帖 <b>198</b></span><span>❤️ 点赞 <b>2,916</b></span><span>👀 浏览 <b>197,001</b></span></div>
+  <a class="src" href="https://x.com/bot/status/2131832930519711874">https://x.com/bot/status/2131832930519711874 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@simonw</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月13日 06:56（北京时间）</span></div>
+  <div class="summary">Simon Willison 提问：Astra 6.2 是 11 月 17 日、6.3 是 12 月 11 日，间隔只有三周半，而 6.3 体感是巨大升级——OpenAI 是怎么做到的？求可信解读。</div>
+  <div class="insight"><b>为什么热：</b>302 条回复在拆迭代速度本身：是训练管线、蒸馏、还是发布节奏管理；模型迭代周期被压缩到周级，本身就是行业信号。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>模型三周一换代意味着产品层要把模型做成可热插拔配置：版本标识、行为回归测试集、prompt/工具兼容矩阵随版本走，别把某代模型的怪癖写死进 UI 文案。</div>
+  <div class="stats"><span>💬 回复 <b>302</b></span><span>🔁 转帖 <b>30</b></span><span>❤️ 点赞 <b>1,862</b></span><span>👀 浏览 <b>154,053</b></span></div>
+  <a class="src" href="https://x.com/simonw/status/2131886021113713028">https://x.com/simonw/status/2131886021113713028 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@AravSrinivas</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月13日 13:44（北京时间）</span></div>
+  <div class="summary">Perplexity CEO 披露：GPT 6.3 Astra 上线该平台仅 24 小时多，外部用量已破 100B tokens，且增长主要来自用户在模型选择器里主动选它。</div>
+  <div class="insight"><b>为什么热：</b>这是发布热度之外第一个第三方用量实数；「主动选择」说明口碑在驱动切换，不只是默认流量。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>模型选择器正在成为产品的一级界面：默认项、能力标签、价格/速度提示、任务类型推荐都会影响选择；做选择器时要给用户可比较的信息，而不是一排名字。</div>
+  <div class="stats"><span>💬 回复 <b>125</b></span><span>🔁 转帖 <b>33</b></span><span>❤️ 点赞 <b>1,313</b></span><span>👀 浏览 <b>70,626</b></span></div>
+  <a class="src" href="https://x.com/AravSrinivas/status/2131988660384076176">https://x.com/AravSrinivas/status/2131988660384076176 ↗</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@goodside</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月13日 14:47（北京时间）</span></div>
+  <div class="summary">Riley Goodside 实测：6.3 Astra 能直接写机器码——整段一分钟 demo 是一个 16 KiB 的 x86-64 Linux 可执行文件，逐字节写出、不用汇编器和编译器，内含每帧处理 524,288 个粒子的 3D 渲染器和立体声音乐合成器。</div>
+  <div class="insight"><b>关键洞察：</b>模型绕过整条工具链直接产出二进制，说明代码生成能力已下沉到字节级；demo 文化从「写应用」变成「写裸机」。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>产物越接近裸二进制，审查界面越重要：字节级 diff 不可读，必须提供行为级验证（运行录屏、帧率、输出采样）与沙箱隔离，别让用户直接下载运行来历不明的生成物。</div>
+  <div class="stats"><span>💬 回复 <b>99</b></span><span>🔁 转帖 <b>147</b></span><span>❤️ 点赞 <b>1,786</b></span><span>👀 浏览 <b>149,292</b></span></div>
+  <a class="src" href="https://x.com/goodside/status/2132004419512549836">https://x.com/goodside/status/2132004419512549836 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月13日 15:20（北京时间）</span></div>
+  <div class="summary">Theo 开炮：SSH 对 TUI 有多糟大家没概念；各家实验室的「远程控制」功能做得更差，ChatGPT 和 Claude 的远程体验都不如 SSH，而 SSH 本身已经很烂。</div>
+  <div class="insight"><b>关键洞察：</b>coding agent 的远程操控层是当前产品短板：全屏终端应用需要差分渲染与低延迟输入通道，原始字节流转发撑不起 60fps 交互。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>远程 agent 界面别再转发终端字节流：把状态同步做成结构化事件（文件 diff、工具调用、审批请求），客户端本地渲染；延迟预算与断线重连状态要显式设计。</div>
+  <div class="stats"><span>💬 回复 <b>147</b></span><span>🔁 转帖 <b>29</b></span><span>❤️ 点赞 <b>1,719</b></span><span>👀 浏览 <b>147,878</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2132012698011615618">https://x.com/theo/status/2132012698011615618 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@hwchase17</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月13日 05:46（北京时间）</span></div>
+  <div class="summary">LangChain 的 Harrison Chase 转变看法：Claude tag 的身份 / 权限 / 记忆模型，其实是把公司内部 harness 暴露到 Slack 的最佳方式——上线时他没看懂，现在认为它对了。</div>
+  <div class="insight"><b>关键洞察：</b>企业 agent 的胜负手不在模型而在身份与权限建模：agent 以谁的身份行动、能碰什么、记得什么，决定了它能不能进生产环境。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>权限模型要可视化：每次行动标注「以谁的身份、用哪项授权」；记忆要有查看/删除入口；审批流按风险分级，低风险自动、高风险弹确认并留审计轨迹。</div>
+  <div class="stats"><span>💬 回复 <b>69</b></span><span>🔁 转帖 <b>9</b></span><span>❤️ 点赞 <b>200</b></span><span>👀 浏览 <b>22,456</b></span></div>
+  <a class="src" href="https://x.com/hwchase17/status/2131868348388688226">https://x.com/hwchase17/status/2131868348388688226 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@a16z</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月13日 06:06（北京时间）</span></div>
+  <div class="summary">a16z 引 Moses Sternstein 的数据：AI agent 输入 token 的 93% 直接来自缓存，人类只有 28%——缓存是 agent 经济性成立的关键：人是一问一答，agent 是给个目标就长时间自转。</div>
+  <div class="insight"><b>关键洞察：</b>agent 成本结构与聊天完全不同：长上下文反复复用使缓存命中率成为第一成本变量，架构设计要围绕「什么进缓存、缓存何时失效」展开。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>在界面上暴露成本构成：缓存命中率、每任务 token 消耗、上下文占用条；长任务开始前给成本预估，超预算时让用户选降级策略，而不是事后账单惊吓。</div>
+  <div class="stats"><span>💬 回复 <b>17</b></span><span>🔁 转帖 <b>12</b></span><span>❤️ 点赞 <b>118</b></span><span>👀 浏览 <b>2,353,398</b></span></div>
+  <a class="src" href="https://x.com/a16z/status/2131873268294664478">https://x.com/a16z/status/2131873268294664478 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@AravSrinivas</span><span class="tag frontier">🧭 前沿方案 · RSI</span><span class="time">X 时间：2026年12月13日 09:14（北京时间）</span></div>
+  <div class="summary">Perplexity 让 Computer 复盘自己做多米诺视频的工作方式、写成 skill 文件、再照着做一个——新视频依然「值得一直看下去」。自我复盘 → 沉淀技能 → 复用产出的完整小闭环。</div>
+  <div class="insight"><b>关键洞察：</b>这是 RSI 常驻主题的实证样本：改进者与执行者同体时，skill 文件成了跨任务的经验载体；但帖子只展示成品，未展示验证环节——谁判定新 skill 真的更好，仍是开放问题。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>skill 沉淀需要审查界面：展示 skill 的 diff、来源任务、适用范围与回滚入口；未经验证的自我改进默认标注「未验证」，让用户决定是否启用，而不是静默写回经验库。</div>
+  <div class="stats"><span>💬 回复 <b>27</b></span><span>🔁 转帖 <b>10</b></span><span>❤️ 点赞 <b>68</b></span><span>👀 浏览 <b>93,096</b></span></div>
+  <a class="src" href="https://x.com/AravSrinivas/status/2131920785006903591">https://x.com/AravSrinivas/status/2131920785006903591 ↗</a>
+</div>
+
+<div class="note">
+<b>采集说明：</b>本期 10 条全部为 X 原创帖，逐条经 xtweet.py 核验原文、作者、时间与互动数（互动数为核验时刻快照）。发现路径：127 个重点账号主页直读（雪花 ID 时间窗筛选）得 100 条候选，99 条核验成功、1 条失败（404）；15 个账号主页抓取失败（FactoryAI、MastraHQ、MetaAI、OpenRouterAI、cursor_ai、langchainai、modal_labs、modelcontextprotocol、raycastapp、windsurf_ai、xai 等），其帖子可能漏检。站外搜索（含 RSI 方向：recursive self-improvement / self-improving agents / self-evolving agents）本期未返回可用的 X 原帖链接，故未采用任何非 X 来源。RSI 为常驻观察主题、无固定名额，本期 1 条入选（Computer 自我复盘写 skill）。
+</div>
+
+<footer>每日 Agent 简报 · 数据来源 X / Twitter · 互动数为采集时刻快照</footer>
+
+</div>
+</body>
+</html>
