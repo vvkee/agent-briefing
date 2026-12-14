@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-15</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 15 日（星期二）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 14 日 03:00 – 12 月 15 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@deepseek_ai</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月14日 20:28（北京时间）</span></div>
+  <div class="summary">DeepSeek-V4.1-Flash-1214 发布：主打「更多自主、更少费力」，Web、App 与 API 同步上线，agentic 能力更强、任务完成更快，API 调用方式不变。</div>
+  <div class="insight"><b>为什么热：</b>本窗口互动断层第一（点赞 38,260、浏览约 292 万），且官方把卖点直接写成 autonomy——模型发布叙事已从跑分转向「能自己把事做完」。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>API 不变、行为变强是最危险的升级：接入方要在界面层做版本钉选与行为回归——同一 prompt 的工具调用轨迹、完成时长、失败模式都要能按版本对比和回滚，别让模型静默升级改掉产品行为。</div>
+  <div class="stats"><span>💬 回复 <b>2,071</b></span><span>🔁 转帖 <b>4,308</b></span><span>❤️ 点赞 <b>38,260</b></span><span>👀 浏览 <b>2,915,731</b></span></div>
+  <a class="src" href="https://x.com/deepseek_ai/status/2132452693746864478">https://x.com/deepseek_ai/status/2132452693746864478 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@claudeai</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月15日 01:52（北京时间）</span></div>
+  <div class="summary">Claude 现在能做手机主屏小组件：描述你想看什么（如会议笔记、匹克球记分牌），Claude 直接构建；小组件可拉取已连接 app 的数据并保持更新，iOS 与 Android beta。</div>
+  <div class="insight"><b>为什么热：</b>生成式 UI 从对话内卡片走到了操作系统桌面——用户描述意图、agent 交付一个常驻、自动刷新的界面组件，这是 generative UI 落地形态的一次跃迁。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>生成组件需要三件套：数据绑定声明（连哪个 app、刷新频率）、权限与失效状态（连接断开时显示什么）、以及可编辑的生成结果（改文案/布局不用重新 prompt）。把组件当「活的产物」管理版本，而不是一次性渲染。</div>
+  <div class="stats"><span>💬 回复 <b>499</b></span><span>🔁 转帖 <b>811</b></span><span>❤️ 点赞 <b>17,365</b></span><span>👀 浏览 <b>755,480</b></span></div>
+  <a class="src" href="https://x.com/claudeai/status/2132534213522149429">https://x.com/claudeai/status/2132534213522149429 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@GeminiApp</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月15日 01:02（北京时间）</span></div>
+  <div class="summary">新 Gemini agent 上线：个人化、主动、更强，打字或说话都在同一条连续对话里完成；官方称这是迈向「通用 AI 助手」的一大步，今日开始推送。</div>
+  <div class="insight"><b>为什么热：</b>与 ChatGPT 同日合并 Chat/Work 形成对照：两家都在消灭「模式切换」，把问答、办事、后台任务收进一条线程。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>单线程承载一切后，信息架构的难点变成线程内的状态分层：即时问答、进行中的后台任务、待确认事项要在同一流里可区分、可定位；主动推送（proactive）必须有频率与免打扰控制，否则连续线程会变成通知噪音。</div>
+  <div class="stats"><span>💬 回复 <b>421</b></span><span>🔁 转帖 <b>742</b></span><span>❤️ 点赞 <b>8,995</b></span><span>👀 浏览 <b>576,795</b></span></div>
+  <a class="src" href="https://x.com/GeminiApp/status/2132521556450701476">https://x.com/GeminiApp/status/2132521556450701476 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ChatGPT</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月15日 02:03（北京时间）</span></div>
+  <div class="summary">ChatGPT 把 Chat 与 Work 合并为一个简化体验：从快速提问到建站、做幻灯片、在网上办事，都在同一对话里完成；Instant 模式下可为复杂任务自动启用更高推理。</div>
+  <div class="insight"><b>为什么热：</b>「模式」是 agent 产品最常见的认知负担，头部产品带头取消它，并把推理强度改为系统自动决策——选择权从用户手里移回系统。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>自动升推理要给可见信号：当前用的强度、为什么升级、预计耗时与成本；产物（站点/幻灯片）在对话流里需要独立的预览与版本入口，别让长对话把产物埋掉。</div>
+  <div class="stats"><span>💬 回复 <b>372</b></span><span>🔁 转帖 <b>277</b></span><span>❤️ 点赞 <b>4,145</b></span><span>👀 浏览 <b>397,151</b></span></div>
+  <a class="src" href="https://x.com/ChatGPT/status/2132537083780825269">https://x.com/ChatGPT/status/2132537083780825269 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@bot</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月14日 04:30（北京时间）</span></div>
+  <div class="summary">Grok Bot 改进财务能力：可在聊天里或新 dashboard 查看余额、支出与交易记录。</div>
+  <div class="insight"><b>为什么热：</b>回复 1,760 条为本窗口第二高——财务数据接入 agent 触发了信任与隐私的大讨论，热度主要来自争议而非点赞。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>金融类 agent 的界面先做信任再做功能：连接范围逐项授权、数据来源与更新时间标注、只读/可操作边界显式区分；dashboard 与聊天两个入口的数据口径必须一致，否则用户先怀疑的是数据本身。</div>
+  <div class="stats"><span>💬 回复 <b>1,760</b></span><span>🔁 转帖 <b>293</b></span><span>❤️ 点赞 <b>6,108</b></span><span>👀 浏览 <b>753,177</b></span></div>
+  <a class="src" href="https://x.com/bot/status/2132211481181856252">https://x.com/bot/status/2132211481181856252 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@OfficialLoganK</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月14日 03:05（北京时间）</span></div>
+  <div class="summary">Logan Kilpatrick 警告：用 AI 最大的陷阱是产出更多 slop（粗制滥造），而不是把质量与工艺提升 10 倍；2027 年每个产品都应该是顶级工艺、设计与深思熟虑。</div>
+  <div class="insight"><b>为什么热：</b>12,751 点赞、679 回复——在生成速度狂飙的当下，「速度换质量」成了 builder 圈子的共识性焦虑，这条把焦虑说成了宣言。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>把工艺做进流水线：生成后自动跑视觉回归、间距/字阶一致性检查、无障碍与性能预算门禁；agent 交付物默认附 diff 与截图对比，让「精修」成为流程而非靠人肉把关。</div>
+  <div class="stats"><span>💬 回复 <b>679</b></span><span>🔁 转帖 <b>717</b></span><span>❤️ 点赞 <b>12,751</b></span><span>👀 浏览 <b>408,106</b></span></div>
+  <a class="src" href="https://x.com/OfficialLoganK/status/2132190247186489765">https://x.com/OfficialLoganK/status/2132190247186489765 ↗</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@deepseek_ai</span><span class="tag frontier">🧭 前沿方案 · RSI</span><span class="time">X 时间：2026年12月14日 20:28（北京时间）</span></div>
+  <div class="summary">DeepSeek 明确写出「Building towards recursive self-improvement」：V4.1-Flash-1214 强化了自身训练所需的关键能力，包括 kernel 开发与框架设计，并自建两个内部基准（Internal-RSI-Infra-Bench 等）来度量这些能力。</div>
+  <div class="insight"><b>关键洞察：</b>RSI 从概念讨论进入「自建 eval 度量自我改进」的工程阶段：改进对象是训练基础设施本身，验证靠内部基准——但基准由改进方自建、自报，独立性正是 RSI 评测的核心难题。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>自我改进的展示界面要把验证链摆在明处：基准由谁建、是否 held-out、改进前后同口径对比、失败案例；自建自报的分数默认标注来源与口径，别让仪表盘把内部指标包装成第三方结论。</div>
+  <div class="stats"><span>💬 回复 <b>54</b></span><span>🔁 转帖 <b>253</b></span><span>❤️ 点赞 <b>3,209</b></span><span>👀 浏览 <b>442,366</b></span></div>
+  <a class="src" href="https://x.com/deepseek_ai/status/2132452704144458070">https://x.com/deepseek_ai/status/2132452704144458070 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ClaudeDevs</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月15日 00:29（北京时间）</span></div>
+  <div class="summary">Claude Code 本地会话的 auto-compact 改为后台提前启动：上下文填满之前 Claude 就先写好摘要，真正需要压缩时通常已就绪，等待大幅减少；代价是略多消耗套餐额度，可在 /config 关闭。</div>
+  <div class="insight"><b>关键洞察：</b>这是把「阻塞式维护操作」改成「预测式后台预计算」的典型：用一点额外成本换掉用户感知到的卡顿，coding agent 的体验竞争正在进入这种细节层。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>长会话产品都该盘点自己的阻塞点（压缩、索引、摘要、预取）：能提前算的放后台，界面上给轻量状态提示与成本说明，并保留关闭开关——透明地用成本换延迟，用户才不会觉得额度被偷花。</div>
+  <div class="stats"><span>💬 回复 <b>158</b></span><span>🔁 转帖 <b>109</b></span><span>❤️ 点赞 <b>2,560</b></span><span>👀 浏览 <b>136,832</b></span></div>
+  <a class="src" href="https://x.com/ClaudeDevs/status/2132513194094846332">https://x.com/ClaudeDevs/status/2132513194094846332 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@cognition</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月15日 02:14（北京时间）</span></div>
+  <div class="summary">Cognition 给 Devin 定了个目标「持续削减云成本」，当天就找到每年 780 万美元的不必要开支；并推出 Devin Outcomes：可度量的目标，由 Devin Bots 自主负责到底。</div>
+  <div class="insight"><b>关键洞察：</b>agent 的交付单位从「任务」升级为「可度量的结果」：目标、指标、自主权打包出售，验收标准前置到定义目标的那一刻。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>Outcome 型产品界面核心是目标仪表盘：指标基线与当前值、agent 已采取的动作清单、每项动作的预期收益与可回滚状态；没有动作级审计，780 万这种数字只会引发「它到底动了什么」的信任危机。</div>
+  <div class="stats"><span>💬 回复 <b>22</b></span><span>🔁 转帖 <b>28</b></span><span>❤️ 点赞 <b>318</b></span><span>👀 浏览 <b>18,665</b></span></div>
+  <a class="src" href="https://x.com/cognition/status/2132539722706956389">https://x.com/cognition/status/2132539722706956389 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@LangChain</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月15日 01:58（北京时间）</span></div>
+  <div class="summary">LangChain 把自家 in-app assistant 重建为 persistent agent：能朝长期目标工作、自己安排后续跟进、在 Slack 里与团队协作，并公开了做法与经验。</div>
+  <div class="insight"><b>关键洞察：</b>「助手 → 常驻 agent」正在成为所有 in-app assistant 的共同演进路径：状态跨会话、主动跟进、多人协作面，三者缺一就还是聊天框。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>persistent agent 需要常驻状态界面：它当前的目标、排队中的跟进、最近在 Slack 里的动作要可查可暂停；主动行为默认带「为什么现在找我」的理由行，并给一键静音到某个时间点。</div>
+  <div class="stats"><span>💬 回复 <b>4</b></span><span>🔁 转帖 <b>9</b></span><span>❤️ 点赞 <b>53</b></span><span>👀 浏览 <b>7,282</b></span></div>
+  <a class="src" href="https://x.com/LangChain/status/2132535604470841673">https://x.com/LangChain/status/2132535604470841673 ↗</a>
+</div>
+
+<div class="note">
+<b>采集说明：</b>本期 10 条全部为 X 原创帖，逐条经 xtweet.py 核验原文、作者、时间与互动数（互动数为核验时刻快照）。发现路径：127 个重点账号主页直读（雪花 ID 时间窗筛选）得 165 条候选，165 条核验成功、0 条失败；15 个账号主页抓取失败（FactoryAI、GuillaumeAlinSF、MastraHQ、MetaAI、OpenRouterAI、cursor_ai、firecrawl_dev、langchainai、modal_labs、modelcontextprotocol、raycastapp、sophie___yang、tldrdan、windsurf_ai、xai），其帖子可能漏检。站外搜索（含 RSI 方向：recursive self-improvement / self-improving agents / self-evolving agents）本期未返回可用的 X 原帖链接，故未采用任何非 X 来源。RSI 为常驻观察主题、无固定名额，本期 1 条入选（DeepSeek 自建 RSI 内部基准）。LangChain 一条发布约 1 小时即入选，互动数尚低，系按方案价值入选。
+</div>
+
+<footer>每日 Agent 简报 · 数据来源 X / Twitter · 互动数为采集时刻快照</footer>
+
+</div>
+</body>
+</html>
