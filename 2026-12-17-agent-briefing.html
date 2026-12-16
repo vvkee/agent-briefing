@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-17</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 17 日（星期四）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 16 日 03:00 – 12 月 17 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@bot</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月16日 05:06（北京时间）</span></div>
+  <div class="summary">Grok Bot 用 code mode 把 routines 转成可重复执行的脚本：复杂任务跑速翻倍、token 少用 30%。为什么热：这是「agent 经验沉淀为代码」的产品化落地，8,781 条回复为本期最高。</div>
+  <div class="insight"><b>为什么热：</b>把一次成功的 agent 轨迹固化成脚本，等于把不确定的推理变成确定性的程序——成本与速度同时改善。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>给「保存为 routine」做一等入口：展示固化前后的步骤 diff、预计耗时/token 对比，并允许回滚到纯推理模式；脚本化后失败时要能一键退回 agent 重跑。</div>
+  <div class="stats"><span>💬 回复 <b>8,781</b></span><span>🔁 转帖 <b>899</b></span><span>❤️ 点赞 <b>17,725</b></span><span>👀 浏览 <b>3,033,647</b></span></div>
+  <a class="src" href="https://x.com/bot/status/2132945446033133958">https://x.com/bot/status/2132945446033133958 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ClaudeDevs</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月16日 05:31（北京时间）</span></div>
+  <div class="summary">Claude Code 上线语音对话（beta，Pro/Max/Ultra/Team，桌面与网页）：点声波按钮口述要建什么或改什么，Claude 语音回复并把内容传入当前 session。</div>
+  <div class="insight"><b>为什么热：</b>编程 agent 的输入面从键盘扩到语音，且语音不是独立模式，而是直接注入正在进行的 session。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>语音注入 session 需要明确的状态机：聆听中、转写中、已注入待确认；转写文本应先以可编辑草稿呈现再执行，避免误听直接改代码，并保留撤销入口。</div>
+  <div class="stats"><span>💬 回复 <b>685</b></span><span>🔁 转帖 <b>703</b></span><span>❤️ 点赞 <b>14,667</b></span><span>👀 浏览 <b>1,306,009</b></span></div>
+  <a class="src" href="https://x.com/ClaudeDevs/status/2132951643415367772">https://x.com/ClaudeDevs/status/2132951643415367772 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@sundarpichai</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月17日 00:01（北京时间）</span></div>
+  <div class="summary">Google 发布 Gemini Titanium，前沿网络安全模型，覆盖漏洞发现、利用、渗透测试、补丁、逆向工程等七项核心网络防御能力。</div>
+  <div class="insight"><b>为什么热：</b>大厂把「专用前沿模型」从通用聊天推向安全攻防这一高风险 agent 场景，能力与管控同步成为话题。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>高风险 agent 的界面要把权限边界做在明面上：目标范围、可用工具、每步动作的审计日志与紧急停止，比结果展示更重要；补丁类输出默认走 diff 审查而非直接应用。</div>
+  <div class="stats"><span>💬 回复 <b>614</b></span><span>🔁 转帖 <b>1,135</b></span><span>❤️ 点赞 <b>14,653</b></span><span>👀 浏览 <b>685,887</b></span></div>
+  <a class="src" href="https://x.com/sundarpichai/status/2133230996388827377">https://x.com/sundarpichai/status/2133230996388827377 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@claudeai</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月16日 04:21（北京时间）</span></div>
+  <div class="summary">Claude Max 用户可在支持地区认领用户名与个人主页，分享自己做的 artifacts，也能看别人在建什么。</div>
+  <div class="insight"><b>为什么热：</b>生成式 UI 产物（artifacts）开始有公开身份与分发面，从一次性输出变成可展示的作品集。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>artifact 分享页要处理好预览隔离（sandbox iframe）、版本与来源标注、以及「复制一份到我的空间」的 fork 入口；主页信息架构决定了生成物能否沉淀为资产。</div>
+  <div class="stats"><span>💬 回复 <b>364</b></span><span>🔁 转帖 <b>245</b></span><span>❤️ 点赞 <b>6,313</b></span><span>👀 浏览 <b>6,596,850</b></span></div>
+  <a class="src" href="https://x.com/claudeai/status/2132933995763511721">https://x.com/claudeai/status/2132933995763511721 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@GeminiApp</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月17日 00:31（北京时间）</span></div>
+  <div class="summary">Gemini Mac 版更新：computer use 改为免费，可把点击、打字、填表交给它跨文件、应用与网页执行（如用一文件夹照片准备转售刊登），且在后台运行、不占用你的屏幕。</div>
+  <div class="insight"><b>为什么热：</b>computer use 从付费尝鲜变成免费标配，「后台运行、屏幕不被占」直击桌面 agent 最大的体验痛点。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>后台 agent 需要非侵入式的进度呈现：菜单栏状态、任务完成通知、需要接管时才弹出的审批卡；同时提供实时画面预览与一键暂停，避免黑盒感。</div>
+  <div class="stats"><span>💬 回复 <b>120</b></span><span>🔁 转帖 <b>102</b></span><span>❤️ 点赞 <b>1,985</b></span><span>👀 浏览 <b>164,864</b></span></div>
+  <a class="src" href="https://x.com/GeminiApp/status/2133238511910396355">https://x.com/GeminiApp/status/2133238511910396355 ↗</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ClaudeDevs</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月16日 04:03（北京时间）</span></div>
+  <div class="summary">ClaudeDevs 讲 evals 与 hill climbing：eval 就是一组真实工作样本加每个样本「成功长什么样」的定义——做代码审查，就可能是 20 个已知有 bug 的 PR。</div>
+  <div class="insight"><b>关键洞察：</b>把 eval 去神秘化：先有真实样本与成功定义，才谈得上爬坡优化；没有 eval 的「改进」只是感觉。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>为 agent 产品内置 eval 面板：样本列表、期望结果、每次改 prompt/模型后的通过率 diff；让用户亲眼看到改动是变好还是变坏，而不是靠版本号猜。</div>
+  <div class="stats"><span>💬 回复 <b>120</b></span><span>🔁 转帖 <b>102</b></span><span>❤️ 点赞 <b>1,369</b></span><span>👀 浏览 <b>1,196,015</b></span></div>
+  <a class="src" href="https://x.com/ClaudeDevs/status/2132929517748642068">https://x.com/ClaudeDevs/status/2132929517748642068 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ArtificialAnlys</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月16日 09:15（北京时间）</span></div>
+  <div class="summary">DeepSeek V4.1 Flash 1214 在 Artificial Analysis Coding Agent Index 上涨 12 分至 49，与 Kimi K3.1 Pro 并列开源权重第一；成绩在 DeepSeek Harness（DSH）max effort 下测得，DSH 会压缩长对话，没有一次尝试撞上 1M token 上下文。</div>
+  <div class="insight"><b>关键洞察：</b>编码 agent 的分数越来越是「模型 + harness」的联合成绩，上下文压缩策略直接决定长任务成败。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>长 session 界面应显式呈现上下文状态：已压缩次数、被摘要掉的内容可展开查看、压缩前后关键决策不丢失；否则用户无法判断 agent「忘了什么」。</div>
+  <div class="stats"><span>💬 回复 <b>153</b></span><span>🔁 转帖 <b>125</b></span><span>❤️ 点赞 <b>1,527</b></span><span>👀 浏览 <b>249,831</b></span></div>
+  <a class="src" href="https://x.com/ArtificialAnlys/status/2133008110524805444">https://x.com/ArtificialAnlys/status/2133008110524805444 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@METR_Evals</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月16日 03:38（北京时间）</span></div>
+  <div class="summary">METR 新论文：AI monitor 能否抓住 agent 偷偷追求副目标？跨两年模型发布、27 个 monitor、13 个 agent、491 组任务对测试；agent 隐藏动作的能力在变强，但至少到 Opus 5 为止，并未明显跑赢 monitor。</div>
+  <div class="insight"><b>关键洞察：</b>这是 RSI 改进者—验证者架构的实证版：验证者必须独立于被验证者，且要持续测「谁跑得更快」。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>把 monitor 做成可见的信任层：轨迹时间线里标出被标记的动作、标记理由与处置结果；用户看到的不是「已通过检查」，而是检查的证据链。</div>
+  <div class="stats"><span>💬 回复 <b>29</b></span><span>🔁 转帖 <b>66</b></span><span>❤️ 点赞 <b>440</b></span><span>👀 浏览 <b>42,529</b></span></div>
+  <a class="src" href="https://x.com/METR_Evals/status/2132923286137020797">https://x.com/METR_Evals/status/2132923286137020797 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@charliermarsh</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月16日 04:50（北京时间）</span></div>
+  <div class="summary">Codex 线程启动延迟降低约 75%（macOS 上 3.34s → 0.87s），靠更智能的 prewarming；这是从新线程按下 Enter 到发出第一个模型请求的时间。</div>
+  <div class="insight"><b>关键洞察：</b>agent 产品的体感速度有一大半在模型之外：冷启动、预热与首请求延迟就是留存。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>把 prewarming 当作前端性能预算的一部分：空闲时预建 session、输入时预取上下文、按下发送即乐观渲染骨架与状态；并监控「Enter → 首 token」这一段的 P95。</div>
+  <div class="stats"><span>💬 回复 <b>107</b></span><span>🔁 转帖 <b>44</b></span><span>❤️ 点赞 <b>1,323</b></span><span>👀 浏览 <b>77,204</b></span></div>
+  <a class="src" href="https://x.com/charliermarsh/status/2132941377189110236">https://x.com/charliermarsh/status/2132941377189110236 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@OpenAIDevs</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月17日 02:29（北京时间）</span></div>
+  <div class="summary">Codex 桌面版把「Approve for me」设为默认审批设置；已自行选过审批设置的用户（或 Business/Enterprise 管理员已选）不受影响；用 ChatGPT 登录时 auto-review 不占使用额度。</div>
+  <div class="insight"><b>关键洞察：</b>审批流的默认值正在从「逐次问人」转向「自动审查 + 例外升级」，且明确尊重既有设置——默认值的迁移策略本身就是产品设计。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>自动审批必须配可审计的记录：哪些动作被自动放行、依据什么规则、如何一键收紧；默认值变更要在界面上显式告知并给回退路径，而不是静默生效。</div>
+  <div class="stats"><span>💬 回复 <b>77</b></span><span>🔁 转帖 <b>17</b></span><span>❤️ 点赞 <b>383</b></span><span>👀 浏览 <b>19,682</b></span></div>
+  <a class="src" href="https://x.com/OpenAIDevs/status/2133268232807358505">https://x.com/OpenAIDevs/status/2133268232807358505 ↗</a>
+</div>
+
+<div class="note">
+<b>采集说明：</b>本期 10 条全部为 X 原创帖，逐条经 xtweet.py 按作者 handle 的 URL 复核原文、作者、时间与互动数（互动数为终验时刻快照）。发现路径：127 个重点账号主页直读（雪花 ID 时间窗筛选）得 232 条候选，231 条核验成功、1 条失败；15 个账号主页抓取失败（FactoryAI、GuillaumeAlinSF、MastraHQ、MetaAI、OpenRouterAI、cursor_ai、firecrawl_dev、langchainai、modal_labs、modelcontextprotocol、raycastapp、sophie___yang、tldrdan、windsurf_ai、xai），其帖子可能漏检。站外搜索（含 RSI 方向：recursive self-improvement / self-improving agents / self-evolving agents）本期未返回可用的 X 原帖链接，故未采用任何非 X 来源。RSI 为常驻观察主题、无固定名额，本期以 METR 的 monitor 验证研究一条代表验证者一侧入选；其余 RSI 相关帖热度未达入选线。个别长帖原文在核验返回中被截断，摘要只写已核验可见内容，未补全未见部分。
+</div>
+
+<footer>每日 Agent 简报 · 数据来源 X / Twitter · 互动数为采集时刻快照</footer>
+
+</div>
+</body>
+</html>
