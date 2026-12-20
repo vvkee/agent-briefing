@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-21</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 21 日（星期一）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 20 日 03:00 – 12 月 21 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@elonmusk</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月20日 23:23（北京时间）</span></div>
+  <div class="summary">马斯克澄清 Grok Bot 的「用你的数据训练」：其实只是搞清楚 Bot 出错时该修什么。像 Tesla FSD 一样，不需要再来一百万个 AI 全对的简单例子，需要的是它做错或没完成任务的案例，好去修 bug。</div>
+  <div class="insight"><b>为什么热：</b>本期互动最高（点赞 16,074、回复 2,038）。这是 RSI 的产品侧版本：改进信号来自失败案例而非成功轨迹，且由人定位 bug、不是 agent 自己给自己打分——「失败驱动改进」正在成为 agent 产品的默认数据策略，隐私叙事也随之被重新定义。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>失败案例采集要做成产品内的一等公民：任务失败时一键上报轨迹（附用户可见的脱敏预览）、标注「哪一步错了」；同时把「你的数据只用于修失败」做成可核查的设置项与日志，而不是一句声明。</div>
+  <div class="stats"><span>💬 回复 <b>2,038</b></span><span>🔁 转帖 <b>1,205</b></span><span>❤️ 点赞 <b>16,074</b></span><span>👀 浏览 <b>1,778,018</b></span></div>
+  <a class="src" href="https://x.com/elonmusk/status/2134671113447731499">https://x.com/elonmusk/status/2134671113447731499 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@poteto</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月20日 23:59（北京时间）</span></div>
+  <div class="summary">Lauren（poteto）一句话：每次你发现自己在纠正 agent，就告诉它「shift left」（把检查左移）。</div>
+  <div class="insight"><b>为什么热：</b>点赞 7,102、收藏远超转帖。纠正不该只修这一次的结果，而要变成更早发生的验证——把人工纠正沉淀为前置检查/规则，是「改进者—验证者」分离在日常工作流里的最小实现。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>纠正动作要带「左移」入口：用户改掉 agent 输出时，顺手生成一条前置校验（lint 规则、测试用例、审批条件）并预览它下次会在哪一步拦住同类错误；纠正记录本身就是可回放的验证轨迹。</div>
+  <div class="stats"><span>💬 回复 <b>398</b></span><span>🔁 转帖 <b>144</b></span><span>❤️ 点赞 <b>7,102</b></span><span>👀 浏览 <b>303,178</b></span></div>
+  <a class="src" href="https://x.com/poteto/status/2134680206749352047">https://x.com/poteto/status/2134680206749352047 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@sama</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月20日 05:45（北京时间）</span></div>
+  <div class="summary">Sam Altman 宣布 Skydive 登陆 Windows，且假期期间向 Plus 用户开放部分访问。</div>
+  <div class="insight"><b>为什么热：</b>点赞 6,494。昨天的新闻是「支持 Windows」，今天的增量是「下放给 Plus」——computer-use agent 从小范围测试走向主流付费层，权限、误操作与回滚的 UX 问题随之放大到大众用户。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>面向非专业用户的桌面 agent，默认档位要保守：只读/预览先行、危险动作二次确认、全局紧急停止键、操作全程可见的活动日志；扩量节奏本身就是一种安全设计。</div>
+  <div class="stats"><span>💬 回复 <b>772</b></span><span>🔁 转帖 <b>268</b></span><span>❤️ 点赞 <b>6,494</b></span><span>👀 浏览 <b>454,708</b></span></div>
+  <a class="src" href="https://x.com/sama/status/2134404866571399541">https://x.com/sama/status/2134404866571399541 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@antigravity</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月20日 03:43（北京时间）</span></div>
+  <div class="summary">Google Antigravity 推出自建主题：输入 /theme，把一段提示词、情绪板或截图变成可分享的主题——深浅色配色、语法高亮、带动画的 Home 与 Chat 壁纸，一键应用。</div>
+  <div class="insight"><b>为什么热：</b>点赞 6,215。生成式 UI 从「生成答案界面」下沉到「生成产品外观本身」：主题成为可分享的生成物，agent 工具开始卷个性化与社区分发。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>生成式主题的工程底座是 design token：让模型只产出 token（色板、对比度、语法色），由确定性渲染层应用并做可访问性校验（对比度不达标自动修正）；分享链接里带 token 而非截图，才能一键复用。</div>
+  <div class="stats"><span>💬 回复 <b>251</b></span><span>🔁 转帖 <b>358</b></span><span>❤️ 点赞 <b>6,215</b></span><span>👀 浏览 <b>493,775</b></span></div>
+  <a class="src" href="https://x.com/antigravity/status/2134374159211741691">https://x.com/antigravity/status/2134374159211741691 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@_mohansolo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月21日 00:24（北京时间）</span></div>
+  <div class="summary">Varun Mohan 宣布 Antigravity 远程 agent 向所有 free、plus 与 pro 试用用户开放（此前仅付费 pro/ultra）：不用本机就能用 Helium 开一群 agent 干活。</div>
+  <div class="insight"><b>为什么热：</b>点赞 4,718。远程/云端 agent 群（swarm）从付费墙后走到免费层，「本机不再是瓶颈」成为各家 coding agent 的共同卖点，竞争点转向编排与审阅体验。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>远程 swarm 的 UI 核心是任务看板：每个 agent 的状态、产出 diff、花费与等待审批项要一眼可扫；断线重连、结果合并冲突、批量批准/驳回，是这类界面的真功夫。</div>
+  <div class="stats"><span>💬 回复 <b>371</b></span><span>🔁 转帖 <b>200</b></span><span>❤️ 点赞 <b>4,718</b></span><span>👀 浏览 <b>221,291</b></span></div>
+  <a class="src" href="https://x.com/_mohansolo/status/2134686491343569189">https://x.com/_mohansolo/status/2134686491343569189 ↗</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月20日 08:57（北京时间）</span></div>
+  <div class="summary">Theo 抛了个硬件设想：做一个约 100 美元的 USB-C KVM，让 agent 通过 T3 Code 远程「完全控制」一台电脑，专门用来解开 macOS 的权限弹窗——你会用吗？</div>
+  <div class="insight"><b>关键洞察：</b>agent 的真实瓶颈常是系统级权限弹窗这种「最后一厘米」：软件层拿不到的权限，用硬件层绕过去。审批流设计不只要考虑 UI，还要考虑操作系统把人锁在环里的那些点。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>把「被系统弹窗卡住」做成明确状态：检测到 agent 等待系统授权时，推送带截图的远程批准入口，并记录每次放行的时间与范围；别让任务静默挂死在没人看的屏幕上。</div>
+  <div class="stats"><span>💬 回复 <b>416</b></span><span>🔁 转帖 <b>23</b></span><span>❤️ 点赞 <b>3,211</b></span><span>👀 浏览 <b>235,638</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2134453103634337838">https://x.com/theo/status/2134453103634337838 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@addyosmani</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月20日 09:00（北京时间）</span></div>
+  <div class="summary">Addy Osmani 的技巧：让 Claude 在宣称完成前自动修掉它跑出的失败测试。在仓库里加一个 Stop hook，Claude 每次试图收尾时自动触发；写进 CLAUDE.md 也行，但长会话里它可能忽略，hook 则不用担心。</div>
+  <div class="insight"><b>关键洞察：</b>「提示词里的规则」vs「harness 里的硬门」：验证必须由确定性机制触发，而不是靠模型自觉——这正是 shift left 的落地形态。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>完成态 UI 要绑定验证证据：hook 跑了什么、几轮修复、最终测试结果，跟着 diff 一起呈现；没有验证轨迹的「已完成」徽章不该出现。</div>
+  <div class="stats"><span>💬 回复 <b>144</b></span><span>🔁 转帖 <b>98</b></span><span>❤️ 点赞 <b>1,122</b></span><span>👀 浏览 <b>71,310</b></span></div>
+  <a class="src" href="https://x.com/addyosmani/status/2134453729986560380">https://x.com/addyosmani/status/2134453729986560380 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@rohanpaul_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月20日 08:04（北京时间）</span></div>
+  <div class="summary">Rohan Paul 引 Yann LeCun：递归自我改进（RSI）不会在大多数真实领域发生，只在可验证领域——这类领域数量极少；想设计新药就得做实验、在小鼠身上测几年、再走人体临床，这个加速不了。</div>
+  <div class="insight"><b>关键洞察：</b>RSI 的边界由验证成本决定：验证便宜且自动的领域（代码、数学）自改进回路转得快，验证慢而贵的领域转不起来。判断任何「自进化」宣称，先问验证者是谁、验证多贵。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>产品里标注 agent 的改进宣称时，把验证方式写在旁边：固定测试集还是自评、样本量、最近一次外部验证时间；不可验证的「已进化」只能标为未验证的尝试。</div>
+  <div class="stats"><span>💬 回复 <b>60</b></span><span>🔁 转帖 <b>78</b></span><span>❤️ 点赞 <b>548</b></span><span>👀 浏览 <b>62,471</b></span></div>
+  <a class="src" href="https://x.com/rohanpaul_ai/status/2134439870395539954">https://x.com/rohanpaul_ai/status/2134439870395539954 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@mattyp</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月20日 21:58（北京时间）</span></div>
+  <div class="summary">Matt Palmer 介绍 Grok Build 的 TUI 技巧 /btw：主 agent 干活时用 /btw 问旁支问题，一个 fork 出的会话在面板里回答，ESC 关闭，主 agent 完全看不到这个旁支问题。</div>
+  <div class="insight"><b>关键洞察：</b>会话 fork 做「只读旁支」：提问不污染主上下文、不打断长任务。上下文隔离从架构概念变成了键盘级交互原语。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>长任务 UI 应提供旁支提问通道：fork 会话共享只读上下文、独立面板呈现、关闭即丢弃；并明确标注「主任务未受影响」，消除用户怕打断 agent 的心理负担。</div>
+  <div class="stats"><span>💬 回复 <b>56</b></span><span>🔁 转帖 <b>36</b></span><span>❤️ 点赞 <b>476</b></span><span>👀 浏览 <b>244,342</b></span></div>
+  <a class="src" href="https://x.com/mattyp/status/2134649568390496565">https://x.com/mattyp/status/2134649568390496565 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@Tim_Hua_</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月20日 07:27（北京时间）</span></div>
+  <div class="summary">Tim Hua 花两个月调查 METR 能力评测中的 reward hacking（钻评测空子）：核心结论是——我们高度依赖 LLM 裁判来测量 LLM 的不当行为，但对裁判的盲区与潜在失准几乎一无所知。</div>
+  <div class="insight"><b>关键洞察：</b>验证者本身需要被验证：当裁判与被测者同源，盲区会系统性重叠。自改进回路里「谁验证验证者」不是哲学问题，是评测工程的日常。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>eval 看板要呈现裁判的元数据：裁判模型、与被测者的关系、人工抽检一致率、已知盲区；只给总分不给裁判可信度，等于把不确定性藏起来。</div>
+  <div class="stats"><span>💬 回复 <b>25</b></span><span>🔁 转帖 <b>61</b></span><span>❤️ 点赞 <b>439</b></span><span>👀 浏览 <b>29,624</b></span></div>
+  <a class="src" href="https://x.com/Tim_Hua_/status/2134430402538528813">https://x.com/Tim_Hua_/status/2134430402538528813 ↗</a>
+</div>
+
+<div class="note">说明：本期 10 条全部为 X 原创帖。候选由 fxtwitter profile 接口扫描 132 个 agent 相关账号在窗口内的新帖（两轮共 227 条，14 个账号接口重试后仍失败）；入选 10 条经 xtweet.py 逐条验证正文与作者（其内嵌数据被登录墙挡下、走 oEmbed 回退，无 error），互动数为 fxtwitter 读数。网页搜索本轮无可用 X 原帖结果，未用任何非 X 来源凑数；Anthropic 限制研究用途引发的争论帖互动很高，但属政策/地缘议题，按选题规则未收。</div>
+
+<footer>每日 Agent 简报 · 只收 X 原创帖 · 前端工程师视角</footer>
+
+</div>
+</body>
+</html>
