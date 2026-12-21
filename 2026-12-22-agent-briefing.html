@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-22</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 22 日（星期二）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 21 日 03:00 – 12 月 22 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@OpenAI</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月21日 22:08（北京时间）</span></div>
+  <div class="summary">OpenAI 推出 Voyager 计划：把「下一代能力跃迁」的内部模型开放给企业与研究者，首个模型 GPT-Ada 已在芯片设计、内核优化、软件工程、动画游戏、物理工程、量化、宇宙学等方向显示变革性效果；合作中学到的东西再回流到面向所有人的模型。</div>
+  <div class="insight"><b>为什么热：</b>本期互动断层第一（点赞 39,165、浏览 527 万）。前沿模型不再「先内部、后发布」二选一，而是分级开放、真实项目当评测场——迭代部署从口号变成产品结构。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>分级开放意味着同一产品里要共存多档模型能力：UI 需显式标注当前模型档位、能力边界与数据回流范围；「你正在用实验模型、轨迹会被用于改进」要做成可见状态而非条款小字。</div>
+  <div class="stats"><span>💬 回复 <b>1,983</b></span><span>🔁 转帖 <b>4,121</b></span><span>❤️ 点赞 <b>39,165</b></span><span>👀 浏览 <b>5,272,785</b></span></div>
+  <a class="src" href="https://x.com/OpenAI/status/2135014448427565210">https://x.com/OpenAI/status/2135014448427565210 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@GeminiApp</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月21日 11:35（北京时间）</span></div>
+  <div class="summary">Gemini 宣布：从别的 AI 应用迁移过来时，可以把记忆和聊天历史一并带过来，并给出操作方式。</div>
+  <div class="insight"><b>为什么热：</b>点赞 7,865。记忆可移植把竞争从「模型谁强」拉到「谁先拆掉迁移成本」——用户资产（记忆/历史）开始被当作可导入导出的数据，而非平台锁定的护城河。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>导入流程是信任界面：导入前预览将带入哪些记忆、逐条可勾选/删除、标注来源应用与时间；导入后提供「这条记忆来自 X 应用」的溯源和一键回滚，避免黑箱合并污染现有记忆。</div>
+  <div class="stats"><span>💬 回复 <b>338</b></span><span>🔁 转帖 <b>623</b></span><span>❤️ 点赞 <b>7,865</b></span><span>👀 浏览 <b>875,833</b></span></div>
+  <a class="src" href="https://x.com/GeminiApp/status/2134855153945903390">https://x.com/GeminiApp/status/2134855153945903390 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@antigravity</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月21日 04:01（北京时间）</span></div>
+  <div class="summary">Antigravity 汇总近期 5 个 UI 体验更新：左侧栏重新设计、对话分叉 + worktrees、最大化面板里的悬浮输入框、浏览器元素选择器 + HTML artifact「Add to Chat」、把对话直接拖进聊天。</div>
+  <div class="insight"><b>为什么热：</b>点赞 4,723。这是一份 agent IDE 的交互模式清单：分叉对话、元素级引用、拖拽上下文——都在解决「如何精确地把上下文喂给 agent、又不丢分支」。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>三个可直接借鉴的组件模式：①对话分叉要带 worktree 隔离与分支血缘图；②元素选择器把 DOM 节点变成结构化引用 chip（选择器+截图+文本）；③拖拽即上下文，拖入时显示 token 成本与来源。</div>
+  <div class="stats"><span>💬 回复 <b>190</b></span><span>🔁 转帖 <b>222</b></span><span>❤️ 点赞 <b>4,723</b></span><span>👀 浏览 <b>293,415</b></span></div>
+  <a class="src" href="https://x.com/antigravity/status/2134741051776565532">https://x.com/antigravity/status/2134741051776565532 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@_mohansolo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月22日 01:58（北京时间）</span></div>
+  <div class="summary">Antigravity 移动 App 在 Android 与 iOS 双端上线，主打管理远程 agent 与远程控制，「swarming 从未如此简单」。</div>
+  <div class="insight"><b>为什么热：</b>点赞 2,085、回复 337。agent 编排的主战场从桌面 IDE 溢出到手机：人不在电脑前时，审批、纠偏、看进度成为移动端刚需。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>移动端不是桌面端的缩小版，而是「指挥台」：只做三件事——看状态（跑/等/卡）、批动作（一键批准/拒绝带 diff 摘要）、改方向（短指令）。推送要按「需要人介入」分级，而非每个事件都推。</div>
+  <div class="stats"><span>💬 回复 <b>337</b></span><span>🔁 转帖 <b>125</b></span><span>❤️ 点赞 <b>2,085</b></span><span>👀 浏览 <b>68,539</b></span></div>
+  <a class="src" href="https://x.com/_mohansolo/status/2135072489416048738">https://x.com/_mohansolo/status/2135072489416048738 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@MistralAI</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月22日 00:43（北京时间）</span></div>
+  <div class="summary">Mistral 发布基准汇总：Mistral 5 在 Artificial Analysis 与 Agent Arena 指数上刷新帕累托前沿；企业工作、真实 agentic 任务、编码等多个榜单进入开放模型前列。</div>
+  <div class="insight"><b>为什么热：</b>点赞 1,830。值得注意的不是名次，而是评测维度本身：Agent Arena、AutomationBench、多轮 agentic 基准——「agent 能力」正在被拆成可比较的指数，而非单点 demo。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>模型选择器别只给名字和价格：把 agentic 指数、编码指数、成本/任务做成可排序的对比表，并标注评测口径与日期；用户选的是「每任务成本 × 成功率」，不是参数量。</div>
+  <div class="stats"><span>💬 回复 <b>87</b></span><span>🔁 转帖 <b>184</b></span><span>❤️ 点赞 <b>1,830</b></span><span>👀 浏览 <b>60,793</b></span></div>
+  <a class="src" href="https://x.com/MistralAI/status/2135053639202844831">https://x.com/MistralAI/status/2135053639202844831 ↗</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@AnthropicAI</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月22日 01:49（北京时间）</span></div>
+  <div class="summary">Anthropic 公开技术综述：如何训练模型对齐，以及如何评估对齐方法的有效性。</div>
+  <div class="insight"><b>关键洞察：</b>回复 518、讨论度高。对齐从「宣称」走向「可评估」：方法与评估方法一起公开，意味着第三方可以复现和质疑——这正是 RSI 里「验证者不能自证」的制度版。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>产品里的安全/对齐状态应可展开：当前策略版本、最近一次评估结果、已知失效模式；给用户一个「为什么拒绝/为什么这样答」的可查入口，而不是只有一句道歉。</div>
+  <div class="stats"><span>💬 回复 <b>518</b></span><span>🔁 转帖 <b>158</b></span><span>❤️ 点赞 <b>1,982</b></span><span>👀 浏览 <b>181,523</b></span></div>
+  <a class="src" href="https://x.com/AnthropicAI/status/2135070130212159638">https://x.com/AnthropicAI/status/2135070130212159638 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ValsAI</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月21日 23:21（北京时间）</span></div>
+  <div class="summary">Vals AI 对 GPT-Ada 做发布前测试，评估其自动化 AI 研究的能力：Vals RSI Index 得分 38.31/100，为其测过的最强模型；较 GPT-6.2 Astra 跳升 9.30 分，是自 GPT-5.5→5.6-Sol 以来最大单次跳升。</div>
+  <div class="insight"><b>关键洞察：</b>RSI 有了专门指数且由第三方测：38 分也提醒——「最强」离满分还远，自改进能力仍是部分能力。第三方测量正是防止 improver 自我打分的基础设施。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>展示能力分数时同时给量程与参照系（满分多少、上一代多少、谁测的）；只报「史上最强」不报 38/100，就是把不确定性藏进形容词里。</div>
+  <div class="stats"><span>💬 回复 <b>27</b></span><span>🔁 转帖 <b>55</b></span><span>❤️ 点赞 <b>678</b></span><span>👀 浏览 <b>57,230</b></span></div>
+  <a class="src" href="https://x.com/ValsAI/status/2135032960168394769">https://x.com/ValsAI/status/2135032960168394769 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@levie</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月21日 11:39（北京时间）</span></div>
+  <div class="summary">Aaron Levie：不能 eval 的就不能自动化，企业自动化几乎全是 eval 的下游。聊天式 ad hoc 使用不需要 eval；但当后台 agent 嵌进业务流程（贷款、理赔、入职、营销），就能持续测量、爬坡优化，并在模型/harness/工具变更后防回归。eval 将从模型训练的专属技能变成每个采用 agent 的企业的核心技能。</div>
+  <div class="insight"><b>关键洞察：</b>回复 222。eval 的定位从「上线前测一次」变成「运行中持续爬坡」——agent 产品卖的不只是执行，还有可测量的改进回路。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>给每个工作流 agent 配 eval 面板：成功率趋势、变更前后对比（模型/harness/工具版本标注在曲线上）、回归告警；让业务方能自己回答「这次更新变好了还是变差了」。</div>
+  <div class="stats"><span>💬 回复 <b>222</b></span><span>🔁 转帖 <b>68</b></span><span>❤️ 点赞 <b>801</b></span><span>👀 浏览 <b>76,501</b></span></div>
+  <a class="src" href="https://x.com/levie/status/2134856154924863991">https://x.com/levie/status/2134856154924863991 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@hwchase17</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月21日 05:13（北京时间）</span></div>
+  <div class="summary">Harrison Chase：LangChain 首个模型 Raven-1 专为 agent 轨迹（trajectories）微调——能廉价分析 trace 后，能做的事一下子多很多；已上 OpenRouter 与 Vercel Gateway。</div>
+  <div class="insight"><b>关键洞察：</b>trace 分析本身成为模型能力：评测、归因、失败分类如果贵，就没人做；把「读轨迹」做便宜，eval 与自改进回路才跑得起来。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>trace 查看器别只做日志瀑布：用廉价模型预标注每步（意图/工具/成败/异常），支持按失败类型筛选、跨运行对比同一步；人只看被标记的片段。</div>
+  <div class="stats"><span>💬 回复 <b>81</b></span><span>🔁 转帖 <b>22</b></span><span>❤️ 点赞 <b>150</b></span><span>👀 浏览 <b>16,813</b></span></div>
+  <a class="src" href="https://x.com/hwchase17/status/2134759201042002108">https://x.com/hwchase17/status/2134759201042002108 ↗</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@github</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月21日 05:50（北京时间）</span></div>
+  <div class="summary">GitHub：合上笔记本，Copilot 还能继续干活——Copilot cloud sandboxes 提供终端、computer use 与端口转发，可以从任何地方（包括手机）测试 agent 的工作成果。</div>
+  <div class="insight"><b>关键洞察：</b>agent 的运行环境与人的设备彻底解耦后，「验收」成为瓶颈：端口转发让预览环境可达，computer use 让 agent 能自测 UI。</div>
+  <div class="takeaway"><b>前端 takeaway：</b>为远程 agent 设计验收面：每个任务一个可分享的预览 URL、状态时间线、截图/diff 并排对比；手机上能完成「看预览→批注→打回/通过」的完整闭环。</div>
+  <div class="stats"><span>💬 回复 <b>73</b></span><span>🔁 转帖 <b>48</b></span><span>❤️ 点赞 <b>433</b></span><span>👀 浏览 <b>80,500</b></span></div>
+  <a class="src" href="https://x.com/github/status/2134768431610130776">https://x.com/github/status/2134768431610130776 ↗</a>
+</div>
+
+<div class="note">说明：本期 10 条全部为 X 原创帖。候选由 fxtwitter profile 接口扫描 132 个 agent 相关账号在窗口内的新帖（两轮合并去重 361 条，其中原创 173 条；15 个账号接口重试后仍失败，未覆盖）；入选 10 条经 xtweet.py 逐条验证正文与作者（其内嵌数据被登录墙挡下、走 oEmbed 回退，无 error 字段），互动数为 fxtwitter 读数。网页搜索本轮无可用 X 原帖结果，未用任何非 X 来源凑数；马斯克 SpaceX 股票等高互动帖与 agent 无关，未收。</div>
+
+<footer>每日 Agent 简报 · 只收 X 原创帖 · 前端工程师视角</footer>
+
+</div>
+</body>
+</html>
