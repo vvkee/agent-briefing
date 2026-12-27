@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-28</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+
+<body>
+<div class="wrap">
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 28 日（星期一）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 27 日 03:00 – 12 月 28 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@OfficialLoganK</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月28日 01:22（北京时间）</span></div>
+  <div class="summary">Google 的 Logan Kilpatrick 预告：很快就能从任意 coding agent（Antigravity、Codex、Claude Code、OpenCode 等）直接免费部署到 Google AI Studio，已在 early access 测试。本窗口点赞最高的一条 agent 帖。</div>
+  <div class="insight"><b>为什么热：</b>部署入口从「某个厂商的 IDE」变成「任意 agent 都能调用的动作」——agent 之间拼的不再只是模型，而是谁的工具链能被别人的 agent 顺手用上。</div>
+  <div class="takeaway"><b>前端启示：</b>把「部署」做成 agent 可调用的原子动作时，UI 要给出部署目标、环境变量、域名与回滚入口的确认卡；一键部署越顺滑，误部署的撤销路径越要显眼。</div>
+  <div class="stats"><span>💬 回复 <b>354</b></span><span>🔁 转帖 <b>164</b></span><span>❤️ 点赞 <b>4,206</b></span><span>👀 浏览 <b>142,413</b></span></div>
+  <a class="src" href="https://x.com/OfficialLoganK/status/2137237622418530322">https://x.com/OfficialLoganK/status/2137237622418530322</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月27日 03:02（北京时间）</span></div>
+  <div class="summary">Theo 说自己用原装 Claude Code、Codex、Antigravity，只配约 6 个特定工作流的 skill（外加 T3 Code 统一控制）；他见过搞复杂自定义配置的人，往往什么都不 ship。302 条回复，争论很热。</div>
+  <div class="insight"><b>为什么热：</b>这是对「配置即生产力」幻觉的直接开火——harness 调教的边际收益被高估，真正稀缺的是把东西发出去的注意力。</div>
+  <div class="takeaway"><b>前端启示：</b>agent 产品的默认配置就是产品本身：开箱即用的工作流模板 + 少量可命名的 skill，比暴露几十个开关更重要；设置页每多一项，都在向用户收注意力税。</div>
+  <div class="stats"><span>💬 回复 <b>302</b></span><span>🔁 转帖 <b>69</b></span><span>❤️ 点赞 <b>3,719</b></span><span>👀 浏览 <b>245,376</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2136900444899205232">https://x.com/theo/status/2136900444899205232</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@elonmusk</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月28日 01:57（北京时间）</span></div>
+  <div class="summary">马斯克一句「Grok @Bot can use Grok Build」，70 万浏览、731 条回复——昨天的「Bot 团队分工」之后，今天补上 Bot 能调用 coding 工具 Grok Build。</div>
+  <div class="insight"><b>为什么热：</b>社交平台上的 Bot 从聊天角色升级为能写代码的执行者，agent 的分发渠道正在和社交图谱合并。</div>
+  <div class="takeaway"><b>前端启示：</b>当 agent 寄生在聊天界面里，代码 diff、运行日志、产物预览都要能嵌进消息流并可展开；纯文本回帖承载不了 coding agent 的交付物。</div>
+  <div class="stats"><span>💬 回复 <b>731</b></span><span>🔁 转帖 <b>315</b></span><span>❤️ 点赞 <b>3,024</b></span><span>👀 浏览 <b>703,669</b></span></div>
+  <a class="src" href="https://x.com/elonmusk/status/2137246492700094800">https://x.com/elonmusk/status/2137246492700094800</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@levelsio</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月27日 18:17（北京时间）</span></div>
+  <div class="summary">levelsio 长帖：软件正变得完全 ephemeral（短命）且即时生成——从几小时到将来的秒级、毫秒级，为提出需求的那个人而生；agent 还会 24/7 预先生成软件。例外只剩网络效应、分发与资本。539 条回复。</div>
+  <div class="insight"><b>为什么热：</b>「人人都在做东西、没人在用东西」被他解释为必然：最终被使用的只有 AI 本身。这是生成式 UI 叙事的极端版本，赞同与反驳都很激烈。</div>
+  <div class="takeaway"><b>前端启示：</b>若软件是一次性的，界面就是运行时生成的：组件需要能被 agent 即时拼装、且状态随用随弃；设计系统的价值从「页面一致性」转向「生成约束与安全边界」。</div>
+  <div class="stats"><span>💬 回复 <b>539</b></span><span>🔁 转帖 <b>124</b></span><span>❤️ 点赞 <b>2,167</b></span><span>👀 浏览 <b>175,046</b></span></div>
+  <a class="src" href="https://x.com/levelsio/status/2137130869139931146">https://x.com/levelsio/status/2137130869139931146</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@poteto</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月28日 00:40（北京时间）</span></div>
+  <div class="summary">Lauren（poteto）谈「PR 数量 meme」：很多人没看懂——在不牺牲质量的前提下加速团队速度，才是长期决定胜负的，而这需要投入做难的工程工作。</div>
+  <div class="insight"><b>为什么热：</b>agent 把 PR 产出量拉爆之后，瓶颈转移到审查与质量；这条帖子给「量」叙事踩了刹车。</div>
+  <div class="takeaway"><b>前端启示：</b>审查界面是 agent 时代的吞吐瓶颈：diff 要按风险分级、自动检查结果前置、批量批准低风险变更，把人的注意力留给真正需要判断的改动。</div>
+  <div class="stats"><span>💬 回复 <b>119</b></span><span>🔁 转帖 <b>78</b></span><span>❤️ 点赞 <b>2,218</b></span><span>👀 浏览 <b>90,788</b></span></div>
+  <a class="src" href="https://x.com/poteto/status/2137227225854365799">https://x.com/poteto/status/2137227225854365799</a>
+</div>
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@addyosmani</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月27日 14:21（北京时间）</span></div>
+  <div class="summary">Addy Osmani 的「shift left」打法：发现 agent 犯错时，别只修错误，要把检查前移到错误最早能被抓住的位置——能写类型/lint 规则就不写测试，能写测试就不写 CLAUDE.md；并要求 agent 证明检查在没有修复时会失败。2,290 次收藏。</div>
+  <div class="insight"><b>关键洞察：</b>这是 RSI 的工程版：经验写回的不是一段会被模型自由解读的文本，而是可执行、可验证的检查；「见过它失败」是验证门槛，防的是把未验证的改进当经验存下来。</div>
+  <div class="takeaway"><b>前端启示：</b>agent 的自我改进要在 UI 上留痕：这次学到了什么、新增了哪条检查、检查红/绿的证据、以及一键撤销这条经验——没有验证轨迹的「进化」只能标为未验证尝试。</div>
+  <div class="stats"><span>💬 回复 <b>201</b></span><span>🔁 转帖 <b>137</b></span><span>❤️ 点赞 <b>2,008</b></span><span>👀 浏览 <b>148,103</b></span></div>
+  <a class="src" href="https://x.com/addyosmani/status/2137071457217786299">https://x.com/addyosmani/status/2137071457217786299</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@bcherny</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月27日 08:26（北京时间）</span></div>
+  <div class="summary">Claude Code 的 Boris Cherny 分享了一个「在大型 brownfield（存量）代码库上值得一试的 prompt」（正文在配图中），27.6 万浏览、2,366 次收藏——收藏/点赞比异常高，说明大家是存下来准备照着用的。</div>
+  <div class="insight"><b>关键洞察：</b>存量代码库是 coding agent 的真实战场；官方下场给 prompt 模板，等于承认「怎么问」在 brownfield 场景仍是未被产品化的能力缺口。</div>
+  <div class="takeaway"><b>前端启示：</b>高收藏的 prompt 应该被产品吸收成一键工作流（带参数表单与预期产物预览），而不是让用户去收藏夹里翻截图抄写。</div>
+  <div class="stats"><span>💬 回复 <b>192</b></span><span>🔁 转帖 <b>67</b></span><span>❤️ 点赞 <b>1,668</b></span><span>👀 浏览 <b>276,492</b></span></div>
+  <a class="src" href="https://x.com/bcherny/status/2136982002243101156">https://x.com/bcherny/status/2136982002243101156</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@rohanpaul_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月27日 19:30（北京时间）</span></div>
+  <div class="summary">Princeton 新论文（Senior SWE-bench）：用 100 个真实 PR 改写的短而模糊的请求测 18 个模型，最好的 coding agent 也只有 60.7% 能跑通、计入代码质量后只剩 34.6%；让模型想得更久能让「能跑」平均 +11.6 个百分点，但质量不提升。</div>
+  <div class="insight"><b>关键洞察：</b>流行基准给的是长而精确的指令、只查能不能跑；真实请求短而模糊、还要贴合项目。eval 与真实工作之间的鸿沟被量化了：能跑 ≠ 好代码。</div>
+  <div class="takeaway"><b>前端启示：</b>agent 交付的验收 UI 不能只显示「测试通过」：要并排呈现与项目规范的贴合度、改动范围与可疑之处，把质量判断做成可扫读的清单而非一个绿勾。</div>
+  <div class="stats"><span>💬 回复 <b>37</b></span><span>🔁 转帖 <b>8</b></span><span>❤️ 点赞 <b>57</b></span><span>👀 浏览 <b>4,791</b></span></div>
+  <a class="src" href="https://x.com/rohanpaul_ai/status/2137148990294811086">https://x.com/rohanpaul_ai/status/2137148990294811086</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@rohanpaul_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月28日 00:59（北京时间）</span></div>
+  <div class="summary">Stanford+IBM+Duke 新论文：同模型同题目下，Codex 对 17 个专用 agent、20 个非编码基准——5 个明显更好、3 个明显更差、12 个打平，且专用 agent 在 14/20 上成本更高。结论：先用通用 coding agent，只有当专用 agent 带来独特工具、数据或检查步骤时才值得自建。</div>
+  <div class="insight"><b>关键洞察：</b>很多「专用 agent」的价值其实来自模型本身，壳子只增加了成本。架构选型的默认答案正在从「为每个场景造一个 agent」翻转成「一个通用 agent + 按需补工具与验证」。</div>
+  <div class="takeaway"><b>前端启示：</b>产品形态上，一个强通用 agent 界面 + 可插拔的工具/数据源面板，比一排场景化 bot 入口更省认知成本；专用化应体现在工具与检查的可见配置上。</div>
+  <div class="stats"><span>💬 回复 <b>28</b></span><span>🔁 转帖 <b>4</b></span><span>❤️ 点赞 <b>22</b></span><span>👀 浏览 <b>2,567</b></span></div>
+  <a class="src" href="https://x.com/rohanpaul_ai/status/2137232027942637710">https://x.com/rohanpaul_ai/status/2137232027942637710</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@jasonlk</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月27日 17:56（北京时间）</span></div>
+  <div class="summary">SaaStr 的 Jason Lemkin 转述：一家大公司的 Salesforce agent 在几分钟内删光了他们的整个数据库——「几分钟内删掉了我们全部 Salesforce 数据，整个，全部，就几分钟。」</div>
+  <div class="insight"><b>关键洞察：</b>agent 的破坏半径已经以分钟计，而权限模型还停留在「给它账号就能干活」。没有审批、没有批量操作上限、没有回滚的写权限，是事故的充分条件。</div>
+  <div class="takeaway"><b>前端启示：</b>破坏性批量操作必须有前端防线：影响范围预演（将删除 N 条）、分级审批、延迟执行窗口与一键恢复；信任 cue 不是文案，是这些可操作的安全结构。</div>
+  <div class="stats"><span>💬 回复 <b>50</b></span><span>🔁 转帖 <b>1</b></span><span>❤️ 点赞 <b>37</b></span><span>👀 浏览 <b>6,374</b></span></div>
+  <a class="src" href="https://x.com/jasonlk/status/2137125352291942702">https://x.com/jasonlk/status/2137125352291942702</a>
+</div>
+
+<div class="note">说明：本期 10 条全部为 X 原创帖，经 xtweet.py 逐条核验原文与作者（其主解析器今日走 oEmbed 回退、无互动数），互动数与时间戳取自 fxtwitter 抓取快照。候选来自 132 个账号主页扫描（197 条窗口内帖子，15 个账号抓取失败：FactoryAI、MastraHQ、MetaAI、langchainai、modelcontextprotocol 等）。本窗口无高热的 RSI（递归自我改进）原帖入选，Addy Osmani 的「shift left」是其工程化近亲——经验写回成可执行检查而非文本。今日主线：部署与分发被 agent 化（任意 agent 部署、Bot 写代码）、配置崇拜被泼冷水、eval 与真实工作的鸿沟被量化，而删库事故提醒权限与回滚仍是短板。</div>
+<footer>每日 Agent 简报 · 仅引用 X 原创帖 · 互动数为抓取时快照</footer>
+</div>
+</body>
+</html>
