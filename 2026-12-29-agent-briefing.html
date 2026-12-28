@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-29</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 29 日（星期二）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 28 日 03:00 – 12 月 29 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@elonmusk</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月28日 13:13（北京时间）</span></div>
+  <div class="summary">马斯克给 Grok Bot 定调：「把你最难的活交给 Grok @Bot，把它当超级聪明的员工，而不是一个聊天机器人。」本窗口浏览量最高的一条 agent 帖（逾千万）。</div>
+  <div class="insight"><b>为什么热：</b>定位叙事从 chatbot 切到 employee，意味着产品预期从「问答」变成「交付」——任务时长、自主权限、验收方式全都要跟着变，这正是各家 agent 产品此刻的共同转向。</div>
+  <div class="takeaway"><b>前端启示：</b>「员工」隐喻要求 UI 有工单感：任务状态、进度、阻塞原因、交付物与验收按钮，而不是一串聊天气泡；把 agent 当员工，就得给它做绩效面板。</div>
+  <div class="stats"><span>💬 回复 <b>1,188</b></span><span>🔁 转帖 <b>1,575</b></span><span>❤️ 点赞 <b>17,115</b></span><span>👀 浏览 <b>10,849,182</b></span></div>
+  <a class="src" href="https://x.com/elonmusk/status/2137416651914317937">https://x.com/elonmusk/status/2137416651914317937</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@antigravity</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月28日 09:14（北京时间）</span></div>
+  <div class="summary">Google Antigravity 公开移动端 App 的设计幕后：安静的 Home 视图 + 「Needs You」过滤器、配对机器与远程环境一个切换器、单手可达的审批区（在输入框上方）、行内计划评论与代码 diff、折叠屏/平板自适应并排布局。理由：agent 跑长任务时，你不该被拴在桌前只为解阻塞或看进度。</div>
+  <div class="insight"><b>为什么热：</b>这是少见的、把 agent 移动端 UX 决策逐条摊开讲的官方帖——「Needs You」把通知模型从事件流改成待办队列，正是长任务 agent 的核心交互问题。</div>
+  <div class="takeaway"><b>前端启示：</b>可直接抄的模式：默认视图只显示需要人介入的 run；审批按钮放在拇指热区；计划评论与 diff 内嵌在同一上下文里，而不是跳去另一个页面。</div>
+  <div class="stats"><span>💬 回复 <b>146</b></span><span>🔁 转帖 <b>107</b></span><span>❤️ 点赞 <b>1,548</b></span><span>👀 浏览 <b>131,816</b></span></div>
+  <a class="src" href="https://x.com/antigravity/status/2137356588222460088">https://x.com/antigravity/status/2137356588222460088</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@_mohansolo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月28日 05:36（北京时间）</span></div>
+  <div class="summary">Varun Mohan 向大公司提问：你们买的那些企业级 AI agent 产品，到底比「在 VM 里跑一个 CLI（如 AGY CLI）+ 一群 agent 蜂群干活」强在哪？284 条回复，企业 agent 的价值叙事被当众拷问。</div>
+  <div class="insight"><b>为什么热：</b>通用 coding agent + 隔离环境正在吞掉垂直 agent 产品的立足点；企业采购若答不出差异化，预算就会流向「CLI + VM」这种可组合的底座。</div>
+  <div class="takeaway"><b>前端启示：</b>垂直 agent 产品的前端必须把差异化做成可见物：领域数据模型、合规审计视图、权限与回滚——这些是裸 CLI 给不了、且能在 UI 上一眼看出的东西。</div>
+  <div class="stats"><span>💬 回复 <b>284</b></span><span>🔁 转帖 <b>31</b></span><span>❤️ 点赞 <b>1,388</b></span><span>👀 浏览 <b>266,993</b></span></div>
+  <a class="src" href="https://x.com/_mohansolo/status/2137301538158874675">https://x.com/_mohansolo/status/2137301538158874675</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@mattyp</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月29日 01:24（北京时间）</span></div>
+  <div class="summary">Grok Bot 节日版更新清单：iMessage 接入、Slack 里的 Primary Bot、Watch a web page（盯网页变化）、用量上限翻倍、朗读、编辑 skill 文件、Grok Bot Wrapped。</div>
+  <div class="insight"><b>为什么热：</b>更新方向很说明问题：入口扩散到 iMessage/Slack、常驻监控（watch page）、skill 文件可编辑——agent 从「一个 App」变成「住在你已有工具里的常驻体」。</div>
+  <div class="takeaway"><b>前端启示：</b>skill 文件编辑器是新品类：要给非工程师做结构化表单 + 原文 diff 双视图；watch 类功能则需要「变化了什么」的增量呈现，而不是整页截图。</div>
+  <div class="stats"><span>💬 回复 <b>141</b></span><span>🔁 转帖 <b>86</b></span><span>❤️ 点赞 <b>1,329</b></span><span>👀 浏览 <b>49,297</b></span></div>
+  <a class="src" href="https://x.com/mattyp/status/2137600478431064481">https://x.com/mattyp/status/2137600478431064481</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@OpenAIDevs</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月29日 02:38（北京时间）</span></div>
+  <div class="summary">Codex Cloud 现在能在 iPhone 上构建并预览 iPhone App：在桌面或手机上描述想要的 iOS 应用，聊天旁就是可交互的实时预览，边聊边迭代，无需 Xcode 环境。</div>
+  <div class="insight"><b>为什么热：</b>「描述 → 实时预览 → 迭代」闭环被搬到手机上，生成式 UI 从演示走向日常开发流；预览与对话并排，是 agent 编程界面的新默认布局。</div>
+  <div class="takeaway"><b>前端启示：</b>聊天 + 实时预览双栏正在成为标配；关键细节是预览状态与对话轮次的绑定——点预览里的元素应能反向定位到生成它的那轮指令，改哪指哪。</div>
+  <div class="stats"><span>💬 回复 <b>71</b></span><span>🔁 转帖 <b>73</b></span><span>❤️ 点赞 <b>936</b></span><span>👀 浏览 <b>34,362</b></span></div>
+  <a class="src" href="https://x.com/OpenAIDevs/status/2137619257206976604">https://x.com/OpenAIDevs/status/2137619257206976604</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@levie</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月28日 12:00（北京时间）</span></div>
+  <div class="summary">Aaron Levie 谈「agent 的苦涩教训」：你为 agent 搭的脚手架（scaffolding）半衰期短得前所未有，架构每 3–6 个月就被新模型能力推翻重来；两年前的工作是约束 agent 精确行事，现在恰恰相反——在安全前提下大幅扩张 agent 能做的事。出路是高度灵活的架构 + 对旧设计零留恋，模型让某层变得多余的那一秒就删掉它。</div>
+  <div class="insight"><b>关键洞察：</b>脚手架是消耗品不是资产；为旧模型能力打的补丁（约束、流程、护栏 UI）在新模型上会反过来拖累效果，删除速度成了竞争力。</div>
+  <div class="takeaway"><b>前端启示：</b>agent 前端要为「删功能」而设计：审批步骤、确认弹窗、引导流程都应可配置、可灰度下线，并用数据证明哪一步的干预还在产生价值。</div>
+  <div class="stats"><span>💬 回复 <b>223</b></span><span>🔁 转帖 <b>70</b></span><span>❤️ 点赞 <b>938</b></span><span>👀 浏览 <b>106,805</b></span></div>
+  <a class="src" href="https://x.com/levie/status/2137398295471509893">https://x.com/levie/status/2137398295471509893</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ArtificialAnlys</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月28日 15:05（北京时间）</span></div>
+  <div class="summary">Artificial Analysis 用 Tokedex 量化 agent 成本：同一模型 GPT-6 Luna（max）、同 322 个软件工程任务，Codex 里每任务 0.19 美元 / 89 轮 / 88 次工具调用，Grok Build 里 0.28 美元 / 195 轮 / 207 次调用——单价相同，差的是 harness 怎么用模型（成本差 1.4 倍，轮次差 2.2 倍，缓存命中率同为 96%）。Tokedex 还能设美元预算、超支拒绝新请求。</div>
+  <div class="insight"><b>关键洞察：</b>agent 成本是 harness 的属性而非模型的属性；只比 token 单价会选错产品，轮次与工具调用次数才是账单的真正驱动项。</div>
+  <div class="takeaway"><b>前端启示：</b>成本可观测性要进产品 UI：每任务的轮次、工具调用、token 与花费实时可见，预算上限做成硬开关——用户对 agent 的信任很大一部分来自「账算得清」。</div>
+  <div class="stats"><span>💬 回复 <b>88</b></span><span>🔁 转帖 <b>9</b></span><span>❤️ 点赞 <b>228</b></span><span>👀 浏览 <b>40,467</b></span></div>
+  <a class="src" href="https://x.com/ArtificialAnlys/status/2137444847242117145">https://x.com/ArtificialAnlys/status/2137444847242117145</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@dair_ai</span><span class="tag frontier">🧭 前沿方案 · RSI</span><span class="time">X 时间：2026年12月28日 23:51（北京时间）</span></div>
+  <div class="summary">RSI 向论文解读：让 harness 自我进化——Evolve（prompt/plan/tool/memory/compaction 五模块在有界循环里逐任务修订）→ Scale（1,000+ 开源 MCP 服务变成 10,000+ 可验证任务）→ Internalize（用进化后 harness 的成功轨迹 SFT 训练通用 agent）。训练任务解决率 52.4%→79.5%（静态重试 4 次仅 47.8%），中位轮次 40→24；进化轨迹训出的 Qwen3.6-27B 在 SkillsBench 得 62.92，静态 pass@4 轨迹只得 49.26。</div>
+  <div class="insight"><b>关键洞察：</b>自我改进的验证者不是模型自己，而是可执行验证的任务集；进化 harness 的价值一半在解题、一半在生产更高质量的训练轨迹——验证闭环决定 RSI 是否成立。</div>
+  <div class="takeaway"><b>前端启示：</b>做自进化 agent 的界面时，把「改了哪个模块、用什么任务验证、通过率变化」做成独立验证轨迹视图；没有这条链的「已进化」只能标注为未验证尝试。</div>
+  <div class="stats"><span>💬 回复 <b>12</b></span><span>🔁 转帖 <b>12</b></span><span>❤️ 点赞 <b>88</b></span><span>👀 浏览 <b>5,517</b></span></div>
+  <a class="src" href="https://x.com/dair_ai/status/2137577068804379119">https://x.com/dair_ai/status/2137577068804379119</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@emollick</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月28日 08:28（北京时间）</span></div>
+  <div class="summary">Ethan Mollick 给一种现象征名：上下文窗口 + 局部吸引子 + 能力边界共同作用下，让模型修 A 会弄坏 B、修 B 又弄坏 A，无限打转。他说这比以前少见了，但仍会发生；272 条回复在给这个循环起名和分享对策。</div>
+  <div class="insight"><b>关键洞察：</b>A/B 振荡是 agent 长任务的典型失效模式，根源常是约束没有被显式固定——模型每轮只看得见当前指令，看不见「不许再动 B」这条累积约束。</div>
+  <div class="takeaway"><b>前端启示：</b>界面应把累积约束做成可见清单（已冻结区域、回归检查项），并在 diff 里高亮「这轮改动触碰了之前修好的部分」；振荡检测（同一文件反复横跳）可以直接做成 UI 警告。</div>
+  <div class="stats"><span>💬 回复 <b>272</b></span><span>🔁 转帖 <b>6</b></span><span>❤️ 点赞 <b>215</b></span><span>👀 浏览 <b>32,757</b></span></div>
+  <a class="src" href="https://x.com/emollick/status/2137344989386379377">https://x.com/emollick/status/2137344989386379377</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月29日 02:30（北京时间）</span></div>
+  <div class="summary">Theo 分享他的日常提示词：「我在飞机上，想把这个 thread 从笔记本挪走，挑一台更好的机器」——让 agent 自己完成会话迁移。「不知道没有这个的人怎么工作。」</div>
+  <div class="insight"><b>关键洞察：</b>会话不再绑定单机：thread 是可迁移的工作单元，agent 负责挑机器、搬上下文、续跑；多机/云端编排的入口正在变成一句自然语言。</div>
+  <div class="takeaway"><b>前端启示：</b>迁移类操作需要状态可视化：当前跑在哪台机器、上下文搬了多少、迁移后如何回滚；把「thread 位置」做成常驻指示器，而不是藏在设置里。</div>
+  <div class="stats"><span>💬 回复 <b>47</b></span><span>🔁 转帖 <b>8</b></span><span>❤️ 点赞 <b>323</b></span><span>👀 浏览 <b>15,148</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2137617162399559894">https://x.com/theo/status/2137617162399559894</a>
+</div>
+
+<div class="note">说明：本期 10 条全部为 X 原创帖，经 xtweet.py 逐条核验原文与作者（其主解析器今日走 oEmbed 回退、无互动数），互动数与时间戳取自 fxtwitter 抓取快照。候选来自 132 个账号主页扫描（214 条窗口内帖子，首轮 40 个账号抓取失败、重试后仍有 15 个失败：FactoryAI、MastraHQ、MetaAI、langchainai、modelcontextprotocol 等）。RSI 线今日有 dair_ai 的 harness 进化论文入选——验证靠可执行任务集而非模型自评。今日主线：agent 被当「员工」而非聊天机器人（Grok Bot 定调 + 更新清单），移动端成为长任务的解阻塞与预览入口（Antigravity 设计幕后、Codex 手机预览），而脚手架半衰期与 harness 成本这两笔账，正在决定谁的产品能活过下一个模型周期。</div>
+<footer>每日 Agent 简报 · 仅引用 X 原创帖 · 互动数为抓取时快照</footer>
+</div>
+</body>
+</html>
