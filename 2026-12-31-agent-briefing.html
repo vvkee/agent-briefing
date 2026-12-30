@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2026-12-31</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2026 年 12 月 31 日（星期四）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 30 日 03:00 – 12 月 31 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@antigravity</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月30日 04:14（北京时间）</span></div>
+  <div class="summary">Google Antigravity 一次上 4 个更新（web + 桌面）：远程 agent 的增强文件查看器进 App、web 端远程对话分叉（conversation forking）、远程 web 聊天里的交互式 MCP Apps、插件在桌面与 web 间同步。个人 Google 账号已可用，文件查看器也覆盖 Workspace/Enterprise。</div>
+  <div class="insight"><b>为什么热：</b>本窗口 agent 产品帖里点赞最高（3,349）。方向很清楚：agent 在远程跑，本地只做查看、分叉与干预——「远程执行 + 本地控制台」正在成为 coding agent 的默认形态。</div>
+  <div class="takeaway"><b>前端启示：</b>对话分叉要做成一等公民：从任意一轮分叉、并行跑、再对比结果，状态模型从线性消息流变成树；文件查看器则要能看远程 agent 的中间产物，而不只是最终 diff。</div>
+  <div class="stats"><span>💬 回复 <b>193</b></span><span>🔁 转帖 <b>214</b></span><span>❤️ 点赞 <b>3,349</b></span><span>👀 浏览 <b>374,571</b></span></div>
+  <a class="src" href="https://x.com/antigravity/status/2138005673271075090">https://x.com/antigravity/status/2138005673271075090</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@simonw</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月30日 09:30（北京时间）</span></div>
+  <div class="summary">Simon Willison 用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio：口头描述一个简单的 3D 物体，它建模并送去打印——「这是我经历过最 Tony Stark Jarvis 的体验」。361 条回复。</div>
+  <div class="insight"><b>为什么热：</b>computer-use 从「演示视频」变成可信 builder 的日常实测；语音 + 屏幕操作 + 物理世界闭环（打印出来），是 agent 体验的一个里程碑式瞬间。</div>
+  <div class="takeaway"><b>前端启示：</b>语音操控 UI 的关键不在识别率，而在过程可见性：agent 正在点哪里、改了什么参数、下一步要做什么，都要实时标注在屏幕上，用户才敢把手离开键盘。</div>
+  <div class="stats"><span>💬 回复 <b>361</b></span><span>🔁 转帖 <b>122</b></span><span>❤️ 点赞 <b>2,957</b></span><span>👀 浏览 <b>114,201</b></span></div>
+  <a class="src" href="https://x.com/simonw/status/2138085313545457866">https://x.com/simonw/status/2138085313545457866</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月30日 09:15（北京时间）</span></div>
+  <div class="summary">Theo 公布一个分水岭数据：自 12 月 23 日起，T3 Code 里的大多数提示词（prompt）是 agent 发的，不是人发的。</div>
+  <div class="insight"><b>为什么热：</b>agent 成为 agent 的主要用户——编排层（orchestrator）调用执行层已经超过人类直聊；产品的数据面（谁在发 prompt、花谁的额度）随之翻转。</div>
+  <div class="takeaway"><b>前端启示：</b>界面要为「agent 发起的会话」重新设计：来源标识（哪个上层 agent 派的活）、父子任务树、批量审批队列，比单人聊天框重要得多；人正在从操作者变成调度员。</div>
+  <div class="stats"><span>💬 回复 <b>286</b></span><span>🔁 转帖 <b>37</b></span><span>❤️ 点赞 <b>2,474</b></span><span>👀 浏览 <b>119,493</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2138081478995300518">https://x.com/theo/status/2138081478995300518</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@yacineMTB</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月30日 22:25（北京时间）</span></div>
+  <div class="summary">kache 晒自己的栈：OpenAI Pro + Gemini Ultra，每月花约 500 美元；他拼命想把 token 用完，结果根本用不完——已经在并行跑一大堆 agent，做诸如跨 GPU 并行 RF 模拟器这种事。</div>
+  <div class="insight"><b>为什么热：</b>瓶颈从「额度不够」翻转成「人的调度能力不够」：订阅制把边际成本压到近零后，限制产出的是任务拆解与验收，而不是 token。</div>
+  <div class="takeaway"><b>前端启示：</b>并行 agent 的控制台核心是注意力分诊：哪些在跑、哪些卡住、哪些等你验收，一屏看清；做不出这个面板，用户买再多额度也用不完。</div>
+  <div class="stats"><span>💬 回复 <b>83</b></span><span>🔁 转帖 <b>6</b></span><span>❤️ 点赞 <b>701</b></span><span>👀 浏览 <b>23,989</b></span></div>
+  <a class="src" href="https://x.com/yacineMTB/status/2138280291214971031">https://x.com/yacineMTB/status/2138280291214971031</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@martin_casado</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月30日 19:10（北京时间）</span></div>
+  <div class="summary">Martin Casado 的 agent 建城实验 58 小时战报：1,431 次提交、约 40 万行代码、36 位贡献者、192 个 PR，基本零人工协调——agent 严格通过 PR 与 GitHub issue 互相协调。「这真可能是我见过最 impressive 的事之一。」</div>
+  <div class="insight"><b>为什么热：</b>昨天是「一天爆了」，今天给出可核查的规模数字：多 agent 协作不需要新协议，GitHub 的 issue/PR/review 就是现成的协调层，而且已经跑到 40 万行量级。</div>
+  <div class="takeaway"><b>前端启示：</b>当贡献者以 agent 为主，review 界面要按风险分级批量处理：自动检查置顶、冲突与锁状态可见、一键回滚；逐行读 diff 的人肉流程在 192 个 PR 面前直接失效。</div>
+  <div class="stats"><span>💬 回复 <b>99</b></span><span>🔁 转帖 <b>33</b></span><span>❤️ 点赞 <b>541</b></span><span>👀 浏览 <b>72,472</b></span></div>
+  <a class="src" href="https://x.com/martin_casado/status/2138231359042936999">https://x.com/martin_casado/status/2138231359042936999</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@rohanpaul_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月30日 09:06（北京时间）</span></div>
+  <div class="summary">Google 新论文《Data Compression via Coding Agents》：把压缩当编码任务——agent 研究单个文件（最长 4 小时）、找出隐藏规律、写一个能精确重建它的小程序；一个 10.09 MB 数据库文件被压到 584 字节。49 个真实文件上，agent 在 42 个上击败 18 种领先压缩器中的最优者，总大小再降 23.7%，解压还快 5.1 倍；代价是压缩算力大得多。</div>
+  <div class="insight"><b>关键洞察：</b>传统压缩器只找相邻字节的重复模式，agent 找的是生成结构（公式、重复存储）；「理解后重写」正在系统性地替代「模式匹配」，压缩只是又一个被改写的老问题。</div>
+  <div class="takeaway"><b>前端启示：</b>同理可用于前端资产：让 agent 理解页面结构后生成最小编码/组件树，而不是靠通用 minifier；但要算清账——离线重算力换在线体积，只适合构建期一次性优化。</div>
+  <div class="stats"><span>💬 回复 <b>101</b></span><span>🔁 转帖 <b>121</b></span><span>❤️ 点赞 <b>865</b></span><span>👀 浏览 <b>35,291</b></span></div>
+  <a class="src" href="https://x.com/rohanpaul_ai/status/2138079312222015821">https://x.com/rohanpaul_ai/status/2138079312222015821</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@hwchase17</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月30日 12:50（北京时间）</span></div>
+  <div class="summary">LangChain 的 Harrison Chase 开炮供应商锁定：「把任何稍微关键的东西锁死在单一模型供应商上，是最蠢的事之一；用供应商 SDK（比如 Claude Agent SDK）构建，是被锁定的最快方式。」143 条回复吵成一片。</div>
+  <div class="insight"><b>关键洞察：</b>agent 框架之争的实质是控制权：SDK 里沉淀的工具、记忆与 eval 格式一旦不可迁移，换模型就等于重写产品；中立 harness 的卖点正是可移植性。</div>
+  <div class="takeaway"><b>前端启示：</b>前端侧同理：把 agent 的状态、工具调用与审批流抽象成自己的协议层再接各家 SDK，UI 不绑死任何一家事件格式；换供应商时只换适配器，不换界面。</div>
+  <div class="stats"><span>💬 回复 <b>143</b></span><span>🔁 转帖 <b>17</b></span><span>❤️ 点赞 <b>158</b></span><span>👀 浏览 <b>13,032</b></span></div>
+  <a class="src" href="https://x.com/hwchase17/status/2138135708644917566">https://x.com/hwchase17/status/2138135708644917566</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@swyx</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月30日 06:39（北京时间）</span></div>
+  <div class="summary">swyx 的断言：AGI 的充要条件是人类水平的实时智能；「阻塞输入的上下文压缩（input-blocking compacting）是反模式，2027 年必须死——Codex/Claude Code 至今还有这个，简直丢人」。他认为 CoT/循环推理是死胡同，SkyDive、Thinky Interaction、Gemini Live 这类实时交互才是正道。</div>
+  <div class="insight"><b>关键洞察：</b>agent 体验的竞争维度从「答得对」转向「反应快、不打断」：压缩上下文时冻结输入，本质是把系统的内部维护成本转嫁给用户的等待。</div>
+  <div class="takeaway"><b>前端启示：</b>compacting 必须后台化：输入永远可用、压缩进度非阻塞提示、压缩前后的上下文差异可查；任何让用户盯着 spinner 的内部维护，都是流失点。</div>
+  <div class="stats"><span>💬 回复 <b>148</b></span><span>🔁 转帖 <b>3</b></span><span>❤️ 点赞 <b>79</b></span><span>👀 浏览 <b>10,970</b></span></div>
+  <a class="src" href="https://x.com/swyx/status/2138042198377803999">https://x.com/swyx/status/2138042198377803999</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@omarsar0</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月30日 23:47（北京时间）</span></div>
+  <div class="summary">论文《Solo or Spawn》测子 agent 委派到底值不值：15 个 CI 修复任务、8 个系统（Claude Code、Codex CLI、Qoder CLI），同模型同 harness 下对比「自己选、单干、固定并行拆分」。自由选择时 5 个系统全解；但每个系统都有某个任务存在另一种策略同样全解、且时间或成本至少砍半。明确命令 Claude Opus 5.5 用子 agent，它三个任务全委派，同一 CPU 预算下只有一个明显变快。</div>
+  <div class="insight"><b>关键洞察：</b>委派不是默认更优，agent 自己的委派判断也不可靠；先在自己的工作负载上实测再决定是否开子 agent——这正是「验证者不能是改进者自己」的工程版。</div>
+  <div class="takeaway"><b>前端启示：</b>子 agent 视图要带成本账：每个子任务花了多少时间/token、与单干基线比省了还是亏了；没有这本账，「并行」只是看起来很忙。</div>
+  <div class="stats"><span>💬 回复 <b>61</b></span><span>🔁 转帖 <b>6</b></span><span>❤️ 点赞 <b>47</b></span><span>👀 浏览 <b>5,424</b></span></div>
+  <a class="src" href="https://x.com/omarsar0/status/2138300837776826514">https://x.com/omarsar0/status/2138300837776826514</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@dair_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月30日 23:35（北京时间）</span></div>
+  <div class="summary">AWS Support 在 1,289 个子 agent 间路由请求的实战：免训练三段式路由器（语义搜索召回 → cross-encoder 重排 → LLM 终选），让 Claude Haiku 4.5 以约 Opus 4.8 的 8% 成本达到同等路由准确率。关键发现：小模型看 100–200 个候选时最准，给到 1,000 个打乱候选召回率跌到 65%；大模型在 50–1,000 间基本平稳。公开基准 AgentSearchBench（9,759 个 agent）上追平微调检索器。</div>
+  <div class="insight"><b>关键洞察：</b>多 agent 系统的规模瓶颈在路由而不在执行；把候选短名单压到 200 以内、把力气花在召回上，小模型就能干大模型的活——成本差一个数量级。</div>
+  <div class="takeaway"><b>前端启示：</b>agent 选择器/技能市场同理：别把上千个 agent 平铺给用户或模型，先检索收窄再展示；路由结果要可解释（为什么选这个），误路由时能一键改派。</div>
+  <div class="stats"><span>💬 回复 <b>15</b></span><span>🔁 转帖 <b>10</b></span><span>❤️ 点赞 <b>61</b></span><span>👀 浏览 <b>5,642</b></span></div>
+  <a class="src" href="https://x.com/dair_ai/status/2138297818075009290">https://x.com/dair_ai/status/2138297818075009290</a>
+</div>
+
+<div class="note">说明：本期 10 条全部为 X 原创帖，经 xtweet.py 逐条核验原文与作者（其主解析器今日走 oEmbed 回退、无互动数），互动数与时间戳取自 fxtwitter 抓取快照。候选来自 132 个账号主页扫描（253 条窗口内帖子，首轮 40 个账号抓取失败、重试后仍有 15 个失败：FactoryAI、MastraHQ、MetaAI、cursor_ai、langchainai、modelcontextprotocol、xai 等）。RSI 线今日无够热的帖子入选（按热度竞争、无配额）。今日主线：agent 成为 agent 的主要用户（T3 多数 prompt 来自 agent、Casado 的 40 万行零协调建城、AWS 的 1,289 子 agent 路由），人的瓶颈从额度变成调度与验收（每月 500 美元 token 用不完）；同时实时性（Skydive 语音操控、compacting 反模式之争）与可移植性（供应商锁定之争）成为体验与架构的下一战场。</div>
+<footer>每日 Agent 简报 · 仅引用 X 原创帖 · 互动数为抓取时快照</footer>
+</div>
+</body>
+</html>
