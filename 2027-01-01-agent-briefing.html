@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日 Agent 简报 · 2027-01-01</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a1a; line-height: 1.7; padding: 16px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header { text-align: center; padding: 28px 16px 20px; }
+  header h1 { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+  header .date { color: #666; font-size: 14px; margin-top: 8px; }
+  header .scope { color: #888; font-size: 13px; margin-top: 4px; }
+  .section-title { font-size: 18px; font-weight: 800; margin: 28px 4px 12px; padding-left: 10px; border-left: 4px solid #1d9bf0; }
+  .card { background: #fff; border-radius: 14px; padding: 18px 18px 14px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .handle { font-weight: 800; font-size: 15px; color: #0f1419; }
+  .tag { font-size: 12px; padding: 3px 10px; border-radius: 20px; font-weight: 700; }
+  .tag.hot { background: #ffe9e9; color: #d63a3a; }
+  .tag.frontier { background: #e6f4ff; color: #1d7fd6; }
+  .time { font-size: 12px; color: #8a8f98; width: 100%; }
+  .summary { font-size: 15px; margin-bottom: 10px; }
+  .insight, .takeaway { font-size: 14px; background: #f7f9fb; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .insight b, .takeaway b { color: #0f1419; }
+  .takeaway { background: #f2fbf3; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: #666; margin: 12px 0 10px; }
+  .stats b { color: #0f1419; }
+  a.src { display: inline-block; font-size: 14px; color: #1d9bf0; text-decoration: none; font-weight: 700; padding: 8px 0; word-break: break-all; }
+  .note { background: #fffbe6; border: 1px solid #f0e6b8; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #6b5d2f; margin-top: 24px; line-height: 1.8; }
+  footer { text-align: center; color: #999; font-size: 12px; margin-top: 24px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>🤖 每日 Agent 简报</h1>
+  <div class="date">2027 年 1 月 1 日（星期五）</div>
+  <div class="scope">来源：X / Twitter 原创帖 · 2026 年 12 月 31 日 03:00 – 2027 年 1 月 1 日 03:00（北京时间）· 前端工程师视角</div>
+</header>
+<div class="section-title">🔥 今日热点</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@thsottiaux</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月31日 12:13（北京时间）</span></div>
+  <div class="summary">OpenAI 的 Tibo 公开道歉：12 月连发 GPT-6.3 Astra、Codex Persistent mode、Skydive 等却不够透明；额度重置是他本人手动决定的，「今年最后一次重置」宣布时其实已排好下一次，并坦言用户不该靠盯 X 通知来判断今晚能不能睡。</div>
+  <div class="insight"><b>为什么热：</b>本窗口互动最高（点赞 63,919、回复 7,086）。agent 产品的信任危机不在模型，在额度与节奏不可预期——开发者体验被运营节奏劫持。</div>
+  <div class="takeaway"><b>前端启示：</b>额度/重置/排队状态必须做进产品内的一等 UI：剩余量、重置时间、下一次变更预告，且变更要可订阅、可审计，不能靠社交媒体广播。</div>
+  <div class="stats"><span>💬 回复 <b>7,086</b></span><span>🔁 转帖 <b>2,940</b></span><span>❤️ 点赞 <b>63,919</b></span><span>👀 浏览 <b>6,425,673</b></span></div>
+  <a class="src" href="https://x.com/thsottiaux/status/2138488687654748540">https://x.com/thsottiaux/status/2138488687654748540</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@DavidRBellamy</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月31日 10:12（北京时间）</span></div>
+  <div class="summary">用户指控 Claude 在其不知情下装了第三方反欺诈追踪器 Sift Science，并藏在 anthropic 域名下；称本地缓存显示数百次后台请求把账号 ID、硬件指纹、对话 URL 乃至私密对话标题明文发给了 Sift。（此为发帖者单方指控，简报未独立核实其技术细节。）</div>
+  <div class="insight"><b>为什么热：</b>点赞 24,883、浏览 260 万。agent 要读你的文件、跑你的机器，信任门槛本就最高；一旦被指「偷偷外发」，伤害远超普通 App。</div>
+  <div class="takeaway"><b>前端启示：</b>第三方 SDK/追踪必须显式披露并给开关：设置页列出每个外发目的地、字段与用途，网络活动日志可查；用第一方域名代理第三方流量在观感上等于隐瞒。</div>
+  <div class="stats"><span>💬 回复 <b>662</b></span><span>🔁 转帖 <b>4,342</b></span><span>❤️ 点赞 <b>24,883</b></span><span>👀 浏览 <b>2,607,798</b></span></div>
+  <a class="src" href="https://x.com/DavidRBellamy/status/2138458339247833340">https://x.com/DavidRBellamy/status/2138458339247833340</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@poteto</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月31日 10:19（北京时间）</span></div>
+  <div class="summary">Lauren 分享新提示词：问 agent「你对自己的建议有高确信度吗？你愿意为这些决定赌上性命吗？」一句话逼模型表态确信度。</div>
+  <div class="insight"><b>为什么热：</b>点赞 16,234、收藏 8,836。大家真正缺的不是更长的推理，而是可校准的置信信号——什么时候该信、什么时候该自己查。</div>
+  <div class="takeaway"><b>前端启示：</b>别让用户靠提示词套确信度：建议卡应自带置信等级、依据链接与「不确定点」清单；低确信时 UI 自动降级为待确认态，而不是与高确信同款呈现。</div>
+  <div class="stats"><span>💬 回复 <b>1,068</b></span><span>🔁 转帖 <b>659</b></span><span>❤️ 点赞 <b>16,234</b></span><span>👀 浏览 <b>796,183</b></span></div>
+  <a class="src" href="https://x.com/poteto/status/2138460115108057535">https://x.com/poteto/status/2138460115108057535</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@_mohansolo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月31日 06:55（北京时间）</span></div>
+  <div class="summary">Antigravity 上线约一周，移动端用量涨得很快，Android 安装已破一百万；团队称已快速改进远程与移动体验，后续还有大量更新。</div>
+  <div class="insight"><b>为什么热：</b>点赞 3,300、回复 618。远程 agent 的控制台正在从桌面迁到手机——派活、盯进度、批审批都发生在碎片时间。</div>
+  <div class="takeaway"><b>前端启示：</b>移动端不是桌面版的缩小：优先做审批卡、状态摘要、diff 速览与一键打断；长日志与完整编辑留给桌面，跨端状态同步要做到秒级一致。</div>
+  <div class="stats"><span>💬 回复 <b>618</b></span><span>🔁 转帖 <b>77</b></span><span>❤️ 点赞 <b>3,300</b></span><span>👀 浏览 <b>242,780</b></span></div>
+  <a class="src" href="https://x.com/_mohansolo/status/2138408635751706986">https://x.com/_mohansolo/status/2138408635751706986</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@theo</span><span class="tag hot">🔥 今日热点</span><span class="time">X 时间：2026年12月31日 06:10（北京时间）</span></div>
+  <div class="summary">Theo 直言：Claude Code 与 Codex 的 agent「记忆」和历史功能总体是负资产，他几个月前就全关了，从没想念过。</div>
+  <div class="insight"><b>为什么热：</b>点赞 2,601、收藏 1,834。记忆是各家都在卷的功能，但重度用户用脚投票：记错、记旧、污染上下文的代价大于收益。</div>
+  <div class="takeaway"><b>前端启示：</b>记忆必须可视、可编辑、可过期：让用户看到本轮注入了哪些记忆、逐条删除/禁用，并标注来源与时间；默认关或默认开，都要给一键总开关。</div>
+  <div class="stats"><span>💬 回复 <b>338</b></span><span>🔁 转帖 <b>70</b></span><span>❤️ 点赞 <b>2,601</b></span><span>👀 浏览 <b>298,134</b></span></div>
+  <a class="src" href="https://x.com/theo/status/2138397215387447458">https://x.com/theo/status/2138397215387447458</a>
+</div>
+
+<div class="section-title">🧭 前沿方案讨论</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@addyosmani</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月31日 15:16（北京时间）</span></div>
+  <div class="summary">Addy Osmani 谈验证闭环的自我改进：评审时发现 bug，别只让 agent 修，还要问它为什么自己的测试没测出来——是没真跑 App，还是测试本身也错了；把结论沉淀成 property test、lint 规则或 verify skill 的显式步骤。验证层本身也要有人审。</div>
+  <div class="insight"><b>关键洞见：</b>验证机制是复利资产：每补一层，后续所有 agent 都受益；漏检不是事故，是验证层缺口的定位信号。</div>
+  <div class="takeaway"><b>前端启示：</b>把「为什么没测出来」做成流程节点：bug 修复卡强制关联新增的验证项（截图对比、交互回放、断言），并在 UI 上展示验证覆盖的变化，而非只展示 diff。</div>
+  <div class="stats"><span>💬 回复 <b>273</b></span><span>🔁 转帖 <b>137</b></span><span>❤️ 点赞 <b>1,878</b></span><span>👀 浏览 <b>191,547</b></span></div>
+  <a class="src" href="https://x.com/addyosmani/status/2138534760326774900">https://x.com/addyosmani/status/2138534760326774900</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@ValsAI</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月31日 04:56（北京时间）</span></div>
+  <div class="summary">Vals AI 发布《2026 AI 报告》，基于 120 万次评测，并给出 2027 预测：完整的递归自我改进（RSI）将在 8 月前达成，闭源与开放权重模型的差距继续拉大等。</div>
+  <div class="insight"><b>关键洞见：</b>把 RSI 写进带日期的预测，等于给行业立了可证伪的标尺——到 8 月看谁来定义「完整」、用什么 eval 验收。</div>
+  <div class="takeaway"><b>前端启示：</b>自进化功能上线前先备好验证轨迹 UI：改了什么、固定测试集、通过率变化；没有独立验证链的「自我改进」只能标为未验证尝试，不能当能力升级展示。</div>
+  <div class="stats"><span>💬 回复 <b>37</b></span><span>🔁 转帖 <b>92</b></span><span>❤️ 点赞 <b>895</b></span><span>👀 浏览 <b>58,979</b></span></div>
+  <a class="src" href="https://x.com/ValsAI/status/2138378832411525372">https://x.com/ValsAI/status/2138378832411525372</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@perplexitydevs</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月31日 04:39（北京时间）</span></div>
+  <div class="summary">Perplexity CLI 现在可以接手 Claude Code 或 Codex 的会话：perplexity --from claude 导入最近一次会话，连历史与上下文一起带过来。</div>
+  <div class="insight"><b>关键洞见：</b>会话正在变成可移植资产：用户不被单一 harness 锁死，哪个 agent 顺手就切哪个，上下文不再重建。</div>
+  <div class="takeaway"><b>前端启示：</b>会话状态要设计成可导出/可导入的标准包（消息、工具调用、文件变更、待审批项），导入时给预览与冲突提示；锁定用户上下文的体验会被跨工具迁移淘汰。</div>
+  <div class="stats"><span>💬 回复 <b>29</b></span><span>🔁 转帖 <b>14</b></span><span>❤️ 点赞 <b>231</b></span><span>👀 浏览 <b>51,595</b></span></div>
+  <a class="src" href="https://x.com/perplexitydevs/status/2138374448713540090">https://x.com/perplexitydevs/status/2138374448713540090</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@dair_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月31日 23:17（北京时间）</span></div>
+  <div class="summary">DAIR.AI 介绍 Schmidhuber 实验室的 Looped-RSI：自改进系统常复制多个 agent 各自改自己、只留最优者，但不同副本学到的东西会被丢弃；Looped-RSI 定期把整个种群的证据合并成一个后继者，改进者单独整合、按其后代质量评分。称在 Qwen/Gemini 多个交互环境中最佳分数最高达 HyperAgent 的 9.9 倍，推理成本相近或更低。</div>
+  <div class="insight"><b>关键洞见：</b>RSI 的瓶颈不只是「改得对不对」，还有种群多样性如何保留与合并；改进者按后代质量评分，是把验证从自评里拆出来的结构。</div>
+  <div class="takeaway"><b>前端启示：</b>多 agent 并行探索时，UI 要能看种群视图：每个分支学到了什么、合并时保留/丢弃了什么、后继者凭什么胜出——合并过程本身就是需要审计的 diff。</div>
+  <div class="stats"><span>💬 回复 <b>12</b></span><span>🔁 转帖 <b>8</b></span><span>❤️ 点赞 <b>89</b></span><span>👀 浏览 <b>6,947</b></span></div>
+  <a class="src" href="https://x.com/dair_ai/status/2138655676251746344">https://x.com/dair_ai/status/2138655676251746344</a>
+</div>
+
+<div class="card">
+  <div class="meta"><span class="handle">@dair_ai</span><span class="tag frontier">🧭 前沿方案</span><span class="time">X 时间：2026年12月31日 03:30（北京时间）</span></div>
+  <div class="summary">一项对 15 个 coding agent harness 的实测：工具调用中途被停、崩溃或超时时，226 个场景里 144 个被误报——要么恢复时丢掉已开始的调用，要么不查状态就报通用错误；命令常在后台继续跑，模型却以为失败了再跑一遍。作者的规则：保留每个已开始调用的记录，只报告 harness 真正知道的；修复后重复执行从 203/315 降到 11/314。</div>
+  <div class="insight"><b>关键洞见：</b>「结果未知」是合法状态，猜测才是 bug；对部署、扣费、发邮件这类不可逆调用，误报失败等于诱发重复执行。</div>
+  <div class="takeaway"><b>前端启示：</b>工具调用卡要有明确的「未知/待确认」态与查状态入口，禁止把超时渲染成失败；重试按钮对不可逆操作必须先做状态核对，再允许再次执行。</div>
+  <div class="stats"><span>💬 回复 <b>13</b></span><span>🔁 转帖 <b>12</b></span><span>❤️ 点赞 <b>62</b></span><span>👀 浏览 <b>7,528</b></span></div>
+  <a class="src" href="https://x.com/dair_ai/status/2138356970478571847">https://x.com/dair_ai/status/2138356970478571847</a>
+</div>
+
+<div class="note">说明：本期 10 条均为 X 原创帖，逐条经 xtweet.py 核验（全部成功返回、无 error），互动数为核验时实测值。发现路径：账号主页直读扫描 132 个账号（含重试补扫），窗口内候选 292 条，按热度与 agent 相关性筛选；站内搜索本期无可用结果。@DavidRBellamy 一条为发帖者指控，简报未独立核实其技术细节，已在卡内标注。</div>
+<footer>每日 Agent 简报 · 数据窗口 2026-12-31 03:00 – 2027-01-01 03:00（北京时间）</footer>
+</div>
+</body>
+</html>
